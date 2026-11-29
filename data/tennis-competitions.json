@@ -2520,6 +2520,12 @@
     "shortName": "Davis Cup Finals SF: FIN vs AUS"
   },
   {
+    "id": "tennis_atp_davis_cup_finals_sf_gbr_vs_esp",
+    "sportId": "tennis",
+    "name": "Davis Cup Finals SF: GBR vs ESP (ATP)",
+    "shortName": "Davis Cup Finals SF: GBR vs ESP"
+  },
+  {
     "id": "tennis_atp_davis_cup_finals_sf_ger_vs_ned",
     "sportId": "tennis",
     "name": "Davis Cup Finals SF: GER vs NED (ATP)",
