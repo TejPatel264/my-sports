@@ -2698,7 +2698,7 @@
       "homeTeam": "team_leeds_united",
       "awayTeam": "team_coventry_city",
       "venue": null,
-      "result": null
+      "result": "3-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -2721,7 +2721,7 @@
       "homeTeam": "team_manchester_united",
       "awayTeam": "team_brentford",
       "venue": null,
-      "result": null
+      "result": "0-4"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -2744,7 +2744,7 @@
       "homeTeam": "team_ipswich_town",
       "awayTeam": "team_aston_villa",
       "venue": null,
-      "result": null
+      "result": "2-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -2767,7 +2767,7 @@
       "homeTeam": "team_everton",
       "awayTeam": "team_liverpool",
       "venue": null,
-      "result": null,
+      "result": "1-1",
       "kind": "football_match"
     },
     "dataQuality": "verified",
