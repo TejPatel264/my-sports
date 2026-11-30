@@ -605,6 +605,11 @@
     "label": "2025"
   },
   {
+    "id": "tennis_atp_davis_cup_finals_f_ita_vs_esp_2026",
+    "competitionId": "tennis_atp_davis_cup_finals_f_ita_vs_esp",
+    "label": "2026"
+  },
+  {
     "id": "tennis_atp_davis_cup_finals_f_ita_vs_ned_2024",
     "competitionId": "tennis_atp_davis_cup_finals_f_ita_vs_ned",
     "label": "2024"

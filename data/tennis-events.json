@@ -943668,5 +943668,57 @@
       "tmlMatchId": "atp_2026-M-DC-2026-FLS-M-GBR-ESP-01_2"
     },
     "id": "evt_tennis_036295"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_davis_cup_finals_f_ita_vs_esp",
+    "seasonId": "tennis_atp_davis_cup_finals_f_ita_vs_esp_2026",
+    "date": "2026-11-29T00:00:00Z",
+    "title": "Lorenzo Musetti vs Rafael Jodar",
+    "participants": [
+      "tennis_player_atp_M0EJ",
+      "tennis_player_atp_J0DZ"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "D",
+      "winner": "tennis_player_atp_M0EJ",
+      "loser": "tennis_player_atp_J0DZ",
+      "score": "6-7(4) 6-2 6-1",
+      "durationMinutes": 182
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-M-DC-2026-FLS-M-ITA-ESP-01_1"
+    },
+    "id": "evt_tennis_036296"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_davis_cup_finals_f_ita_vs_esp",
+    "seasonId": "tennis_atp_davis_cup_finals_f_ita_vs_esp_2026",
+    "date": "2026-11-29T00:00:00Z",
+    "title": "Carlos Alcaraz vs Flavio Cobolli",
+    "participants": [
+      "tennis_player_atp_A0E2",
+      "tennis_player_atp_C0E9"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "D",
+      "winner": "tennis_player_atp_A0E2",
+      "loser": "tennis_player_atp_C0E9",
+      "score": "6-2 7-6(4)",
+      "durationMinutes": 93
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-M-DC-2026-FLS-M-ITA-ESP-01_2"
+    },
+    "id": "evt_tennis_036297"
   }
 ]
