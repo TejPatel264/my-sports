@@ -4982,7 +4982,7 @@
       "homeTeam": "team_sheffield_united",
       "awayTeam": "team_west_ham_united",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5005,7 +5005,7 @@
       "homeTeam": "team_bristol_city",
       "awayTeam": "team_swansea_city",
       "venue": null,
-      "result": null
+      "result": "0-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5028,7 +5028,7 @@
       "homeTeam": "team_bolton_wanderers",
       "awayTeam": "team_blackburn_rovers",
       "venue": null,
-      "result": null
+      "result": "0-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5051,7 +5051,7 @@
       "homeTeam": "team_middlesbrough",
       "awayTeam": "team_derby_county",
       "venue": null,
-      "result": null
+      "result": "0-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5074,7 +5074,7 @@
       "homeTeam": "team_watford",
       "awayTeam": "team_millwall",
       "venue": null,
-      "result": null
+      "result": "0-0"
     },
     "dataQuality": "verified",
     "externalIds": {

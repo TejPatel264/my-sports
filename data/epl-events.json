@@ -3135,7 +3135,7 @@
       "homeTeam": "team_chelsea",
       "awayTeam": "team_liverpool",
       "venue": null,
-      "result": null,
+      "result": "0-0",
       "kind": "football_match"
     },
     "dataQuality": "verified",
