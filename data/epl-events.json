@@ -3135,35 +3135,12 @@
       "homeTeam": "team_chelsea",
       "awayTeam": "team_liverpool",
       "venue": null,
-      "result": "0-0",
+      "result": "3-0",
       "kind": "football_match"
     },
     "dataQuality": "verified",
     "externalIds": {
       "footballDataOrgId": 560676
-    }
-  },
-  {
-    "id": "evt_epl_075",
-    "sportId": "football",
-    "competitionId": "epl",
-    "seasonId": "epl_2026_27",
-    "date": "2026-12-05T15:00:00Z",
-    "title": "Manchester United vs Coventry City",
-    "participants": [
-      "team_manchester_united",
-      "team_coventry_city"
-    ],
-    "sportData": {
-      "homeTeam": "team_manchester_united",
-      "awayTeam": "team_coventry_city",
-      "venue": null,
-      "result": null,
-      "kind": "football_match"
-    },
-    "dataQuality": "verified",
-    "externalIds": {
-      "footballDataOrgId": 560673
     }
   },
   {
@@ -3181,7 +3158,7 @@
       "homeTeam": "team_leeds_united",
       "awayTeam": "team_ipswich_town",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3204,7 +3181,7 @@
       "homeTeam": "team_afc_bournemouth",
       "awayTeam": "team_hull_city",
       "venue": null,
-      "result": null
+      "result": "0-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3227,13 +3204,36 @@
       "homeTeam": "team_aston_villa",
       "awayTeam": "team_crystal_palace",
       "venue": null,
-      "result": null
+      "result": "3-3"
     },
     "dataQuality": "verified",
     "externalIds": {
       "footballDataOrgId": 560679
     },
     "id": "evt_epl_177"
+  },
+  {
+    "id": "evt_epl_075",
+    "sportId": "football",
+    "competitionId": "epl",
+    "seasonId": "epl_2026_27",
+    "date": "2026-12-05T16:35:00Z",
+    "title": "Manchester United vs Coventry City",
+    "participants": [
+      "team_manchester_united",
+      "team_coventry_city"
+    ],
+    "sportData": {
+      "homeTeam": "team_manchester_united",
+      "awayTeam": "team_coventry_city",
+      "venue": null,
+      "result": "3-1",
+      "kind": "football_match"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "footballDataOrgId": 560673
+    }
   },
   {
     "sportId": "football",
@@ -3250,7 +3250,7 @@
       "homeTeam": "team_nottingham_forest",
       "awayTeam": "team_brighton_and_hove_albion",
       "venue": null,
-      "result": null
+      "result": "0-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3273,7 +3273,7 @@
       "homeTeam": "team_brentford",
       "awayTeam": "team_manchester_city",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
