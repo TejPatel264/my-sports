@@ -377352,5 +377352,2343 @@
       "cricsheetId": "1559567"
     },
     "id": "evt_cricket_13406"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-04T00:00:00Z",
+    "title": "New Zealand vs India",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "India tour of New Zealand, Match 1",
+      "venue": "Eden Park, Auckland",
+      "result": "India won by 5 wickets (D/L)",
+      "toss": {
+        "winner": "India",
+        "decision": "field"
+      },
+      "playerOfMatch": "A Kamboj"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539437"
+    },
+    "id": "evt_cricket_13424"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-04T00:00:00Z",
+    "title": "United Arab Emirates vs Oman",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_oman"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Men's Cricket World Cup League 2, Match 144",
+      "venue": "ICC Academy, Dubai",
+      "result": "United Arab Emirates won by 42 runs",
+      "toss": {
+        "winner": "Oman",
+        "decision": "field"
+      },
+      "playerOfMatch": "Basil Hameed"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1559568"
+    },
+    "id": "evt_cricket_13428"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-05T00:00:00Z",
+    "title": "West Indies vs Bangladesh",
+    "participants": [
+      "cricket_team_west_indies",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "West Indies tour of Bangladesh, Match 2",
+      "venue": "Sylhet International Cricket Stadium",
+      "result": "Match drawn",
+      "toss": {
+        "winner": "West Indies",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Towhid Hridoy",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1553296"
+    },
+    "id": "evt_cricket_13418"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-06T00:00:00Z",
+    "title": "Namibia vs Uganda",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 1",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Uganda won by 4 wickets",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "R Musamali"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560718"
+    },
+    "id": "evt_cricket_13474"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-06T00:00:00Z",
+    "title": "Rwanda vs United States of America",
+    "participants": [
+      "cricket_team_rwanda",
+      "cricket_team_united_states_of_america"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 2",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Rwanda won by 14 runs",
+      "toss": {
+        "winner": "Rwanda",
+        "decision": "bat"
+      },
+      "playerOfMatch": "A Ikuzwe"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560719"
+    },
+    "id": "evt_cricket_13475"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-07T00:00:00Z",
+    "title": "New Zealand vs India",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "India tour of New Zealand, Match 2",
+      "venue": "Hnry Stadium, Wellington",
+      "result": "India won by 4 runs (D/L)",
+      "toss": {
+        "winner": "India",
+        "decision": "field"
+      },
+      "playerOfMatch": "Gurnoor Brar"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539438"
+    },
+    "id": "evt_cricket_13425"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-07T00:00:00Z",
+    "title": "Namibia vs United States of America",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_united_states_of_america"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 3",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Namibia won by 8 runs",
+      "toss": {
+        "winner": "United States of America",
+        "decision": "field"
+      },
+      "playerOfMatch": "JA Diergaardt"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560720"
+    },
+    "id": "evt_cricket_13476"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-07T00:00:00Z",
+    "title": "Uganda vs Rwanda",
+    "participants": [
+      "cricket_team_uganda",
+      "cricket_team_rwanda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 4",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Uganda won by 6 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "bat"
+      },
+      "playerOfMatch": "I Nakisuuyi"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560721"
+    },
+    "id": "evt_cricket_13477"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-08T00:00:00Z",
+    "title": "Namibia vs Rwanda",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_rwanda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 5",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Namibia won by 39 runs",
+      "toss": {
+        "winner": "Namibia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "KA Green"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560722"
+    },
+    "id": "evt_cricket_13478"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-08T00:00:00Z",
+    "title": "United States of America vs Uganda",
+    "participants": [
+      "cricket_team_united_states_of_america",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 6",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Uganda won by 7 wickets",
+      "toss": {
+        "winner": "United States of America",
+        "decision": "bat"
+      },
+      "playerOfMatch": "S Nampiina"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560723"
+    },
+    "id": "evt_cricket_13479"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-09T00:00:00Z",
+    "title": "Pakistan vs Sri Lanka",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "Sri Lanka tour of Pakistan, Match 1",
+      "venue": "Rawalpindi Cricket Stadium",
+      "result": "Match drawn",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "field"
+      },
+      "playerOfMatch": "Saqib Khan",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1550711"
+    },
+    "id": "evt_cricket_13416"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-10T00:00:00Z",
+    "title": "Rwanda vs United States of America",
+    "participants": [
+      "cricket_team_rwanda",
+      "cricket_team_united_states_of_america"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 7",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Rwanda won by 2 runs",
+      "toss": {
+        "winner": "United States of America",
+        "decision": "field"
+      },
+      "playerOfMatch": "MD Bimenyimana"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560724"
+    },
+    "id": "evt_cricket_13480"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-10T00:00:00Z",
+    "title": "Namibia vs Uganda",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 8",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Namibia won by 4 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "JA Diergaardt"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560725"
+    },
+    "id": "evt_cricket_13481"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-11T00:00:00Z",
+    "title": "Rwanda vs Uganda",
+    "participants": [
+      "cricket_team_rwanda",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 9",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Rwanda won by 18 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "R Uwimana"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560726"
+    },
+    "id": "evt_cricket_13482"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-11T00:00:00Z",
+    "title": "Namibia vs United States of America",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_united_states_of_america"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 10",
+      "venue": "Entebbe Cricket Oval",
+      "result": "United States of America won by 1 wicket",
+      "toss": {
+        "winner": "United States of America",
+        "decision": "field"
+      },
+      "playerOfMatch": "S Kambalapalli"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560727"
+    },
+    "id": "evt_cricket_13483"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Ireland vs Sri Lanka",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 1",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Sri Lanka won by 10 wickets",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "field"
+      },
+      "playerOfMatch": "S Sandeepani"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557543"
+    },
+    "id": "evt_cricket_13444"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Papua New Guinea vs Scotland",
+    "participants": [
+      "cricket_team_papua_new_guinea",
+      "cricket_team_scotland"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 2",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Scotland won by 7 wickets",
+      "toss": {
+        "winner": "Scotland",
+        "decision": "field"
+      },
+      "playerOfMatch": "K Fraser"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557544"
+    },
+    "id": "evt_cricket_13445"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Bangladesh vs Pakistan",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_pakistan"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 3",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Pakistan won by 8 wickets",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Tuba Hassan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557545"
+    },
+    "id": "evt_cricket_13446"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Thailand vs Netherlands",
+    "participants": [
+      "cricket_team_thailand",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 4",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Netherlands won by 5 wickets",
+      "toss": {
+        "winner": "Thailand",
+        "decision": "bat"
+      },
+      "playerOfMatch": "HDJ Siegers"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557546"
+    },
+    "id": "evt_cricket_13447"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Uganda vs United States of America",
+    "participants": [
+      "cricket_team_uganda",
+      "cricket_team_united_states_of_america"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 11",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Uganda won by 14 runs",
+      "toss": {
+        "winner": "United States of America",
+        "decision": "field"
+      },
+      "playerOfMatch": "S Nampiina"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560728"
+    },
+    "id": "evt_cricket_13484"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-12T00:00:00Z",
+    "title": "Namibia vs Rwanda",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_rwanda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series, Match 12",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Rwanda won by 4 wickets",
+      "toss": {
+        "winner": "Namibia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "A Ikuzwe"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560729"
+    },
+    "id": "evt_cricket_13485"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "England vs Australia",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "England tour of Australia, Match 1",
+      "venue": "Perth Stadium",
+      "result": "Australia won by 7 wickets",
+      "toss": {
+        "winner": "Australia",
+        "decision": "field"
+      },
+      "playerOfMatch": "M Beardman"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528703"
+    },
+    "id": "evt_cricket_13421"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "New Zealand vs India",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "India tour of New Zealand, Match 4",
+      "venue": "Bay Oval, Mount Maunganui",
+      "result": "New Zealand won by 244 runs",
+      "toss": {
+        "winner": "India",
+        "decision": "field"
+      },
+      "playerOfMatch": "MJ Henry"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539440"
+    },
+    "id": "evt_cricket_13426"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "Scotland vs Sri Lanka",
+    "participants": [
+      "cricket_team_scotland",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 5",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Sri Lanka won by 4 wickets",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "field"
+      },
+      "playerOfMatch": "RMVD Gunaratne"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557547"
+    },
+    "id": "evt_cricket_13448"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "Ireland vs United Arab Emirates",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_united_arab_emirates"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 6",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Ireland won by 61 runs",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "field"
+      },
+      "playerOfMatch": "GH Lewis"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557548"
+    },
+    "id": "evt_cricket_13449"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "Pakistan vs Thailand",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 7",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Pakistan won by 24 runs",
+      "toss": {
+        "winner": "Pakistan",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Ayesha Zafar"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557549"
+    },
+    "id": "evt_cricket_13450"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-13T00:00:00Z",
+    "title": "Zimbabwe vs Bangladesh",
+    "participants": [
+      "cricket_team_zimbabwe",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 8",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Bangladesh won by 9 wickets",
+      "toss": {
+        "winner": "Zimbabwe",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Dilara Akter"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557550"
+    },
+    "id": "evt_cricket_13451"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-14T00:00:00Z",
+    "title": "United States of America vs Namibia",
+    "participants": [
+      "cricket_team_united_states_of_america",
+      "cricket_team_namibia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series",
+      "venue": "Entebbe Cricket Oval",
+      "result": "United States of America won by 28 runs",
+      "toss": {
+        "winner": "Namibia",
+        "decision": "field"
+      },
+      "playerOfMatch": "T Chopra"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560730"
+    },
+    "id": "evt_cricket_13486"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-14T00:00:00Z",
+    "title": "Uganda vs Rwanda",
+    "participants": [
+      "cricket_team_uganda",
+      "cricket_team_rwanda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Women's Victoria T20 Series",
+      "venue": "Entebbe Cricket Oval",
+      "result": "Uganda won by 19 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "bat"
+      },
+      "playerOfMatch": "C Aweko"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1560731"
+    },
+    "id": "evt_cricket_13487"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Bangladesh vs South Africa",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "Bangladesh tour of South Africa, Match 1",
+      "venue": "Wanderers Stadium, Johannesburg",
+      "result": "South Africa won by 9 wickets",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "bat"
+      },
+      "playerOfMatch": "K Rabada",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525662"
+    },
+    "id": "evt_cricket_13412"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "England vs Australia",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "England tour of Australia, Match 2",
+      "venue": "Adelaide Oval",
+      "result": "England won by 135 runs",
+      "toss": {
+        "winner": "Australia",
+        "decision": "field"
+      },
+      "playerOfMatch": "T Banton"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528704"
+    },
+    "id": "evt_cricket_13422"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "India vs New Zealand",
+    "participants": [
+      "cricket_team_india",
+      "cricket_team_new_zealand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "India tour of New Zealand, Match 5",
+      "venue": "Bay Oval, Mount Maunganui",
+      "result": "India won by 22 runs",
+      "toss": {
+        "winner": "New Zealand",
+        "decision": "field"
+      },
+      "playerOfMatch": "Arshdeep Singh"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539441"
+    },
+    "id": "evt_cricket_13427"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 1",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Falkland Islands won by 7 wickets",
+      "toss": {
+        "winner": "Costa Rica",
+        "decision": "bat"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562227"
+    },
+    "id": "evt_cricket_13437"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 2",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Falkland Islands won by 9 wickets",
+      "toss": {
+        "winner": "Falkland Islands",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562228"
+    },
+    "id": "evt_cricket_13438"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Zimbabwe vs Thailand",
+    "participants": [
+      "cricket_team_zimbabwe",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 9",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Zimbabwe won by 28 runs",
+      "toss": {
+        "winner": "Thailand",
+        "decision": "field"
+      },
+      "playerOfMatch": "C Mutasa"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557551"
+    },
+    "id": "evt_cricket_13452"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Pakistan vs Netherlands",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 10",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Netherlands won by 8 wickets",
+      "toss": {
+        "winner": "Netherlands",
+        "decision": "field"
+      },
+      "playerOfMatch": "HDJ Siegers"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557552"
+    },
+    "id": "evt_cricket_13453"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "United Arab Emirates vs Scotland",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_scotland"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 11",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Scotland won by 7 wickets",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "bat"
+      },
+      "playerOfMatch": "KE Bryce"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557553"
+    },
+    "id": "evt_cricket_13454"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-15T00:00:00Z",
+    "title": "Sri Lanka vs Papua New Guinea",
+    "participants": [
+      "cricket_team_sri_lanka",
+      "cricket_team_papua_new_guinea"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 12",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Sri Lanka won by 67 runs",
+      "toss": {
+        "winner": "Papua New Guinea",
+        "decision": "field"
+      },
+      "playerOfMatch": "RMVD Gunaratne"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557554"
+    },
+    "id": "evt_cricket_13455"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-16T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 3",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Falkland Islands won by 7 wickets",
+      "toss": {
+        "winner": "Falkland Islands",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562229"
+    },
+    "id": "evt_cricket_13439"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-16T00:00:00Z",
+    "title": "Bangladesh vs Netherlands",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 13",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Netherlands won by 5 wickets",
+      "toss": {
+        "winner": "Netherlands",
+        "decision": "field"
+      },
+      "playerOfMatch": "SL Kalis"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557555"
+    },
+    "id": "evt_cricket_13456"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-16T00:00:00Z",
+    "title": "Pakistan vs Zimbabwe",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_zimbabwe"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 14",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Pakistan won by 51 runs",
+      "toss": {
+        "winner": "Zimbabwe",
+        "decision": "field"
+      },
+      "playerOfMatch": "Muneeba Ali"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557556"
+    },
+    "id": "evt_cricket_13457"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-16T00:00:00Z",
+    "title": "Ireland vs Papua New Guinea",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_papua_new_guinea"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 15",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Ireland won by 45 runs",
+      "toss": {
+        "winner": "Papua New Guinea",
+        "decision": "field"
+      },
+      "playerOfMatch": "GH Lewis"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557557"
+    },
+    "id": "evt_cricket_13458"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-16T00:00:00Z",
+    "title": "United Arab Emirates vs Sri Lanka",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 16",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Sri Lanka won by 5 wickets",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "bat"
+      },
+      "playerOfMatch": "WK Dilhari"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557558"
+    },
+    "id": "evt_cricket_13459"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-17T00:00:00Z",
+    "title": "Sri Lanka vs Pakistan",
+    "participants": [
+      "cricket_team_sri_lanka",
+      "cricket_team_pakistan"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "Sri Lanka tour of Pakistan, Match 2",
+      "venue": "Rawalpindi Cricket Stadium",
+      "result": "Pakistan won by 8 wickets",
+      "toss": {
+        "winner": "Pakistan",
+        "decision": "field"
+      },
+      "playerOfMatch": "Mohammad Abbas",
+      "actualDays": 4,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1550712"
+    },
+    "id": "evt_cricket_13417"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-17T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 5",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Falkland Islands won by 6 wickets",
+      "toss": {
+        "winner": "Falkland Islands",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562231"
+    },
+    "id": "evt_cricket_13440"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "England vs Australia",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "England tour of Australia, Match 3",
+      "venue": "Bellerive Oval, Hobart",
+      "result": "England won by 97 runs",
+      "toss": {
+        "winner": "England",
+        "decision": "bat"
+      },
+      "playerOfMatch": "BM Duckett"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528705"
+    },
+    "id": "evt_cricket_13423"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 7",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Costa Rica won by 10 runs",
+      "toss": {
+        "winner": "Falkland Islands",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562233"
+    },
+    "id": "evt_cricket_13441"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "Costa Rica vs Falkland Islands",
+    "participants": [
+      "cricket_team_costa_rica",
+      "cricket_team_falkland_islands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Costa Rica tour of Falkland Islands, Match 8",
+      "venue": "Platinum Oval, Stanley",
+      "result": "Falkland Islands won by 7 wickets",
+      "toss": {
+        "winner": "Costa Rica",
+        "decision": "bat"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562234"
+    },
+    "id": "evt_cricket_13442"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "United Arab Emirates vs Papua New Guinea",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_papua_new_guinea"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 17",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "United Arab Emirates won by 70 runs",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "bat"
+      },
+      "playerOfMatch": "ER Oza"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557559"
+    },
+    "id": "evt_cricket_13460"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "Ireland vs Scotland",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_scotland"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 18",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Scotland won by 8 wickets",
+      "toss": {
+        "winner": "Ireland",
+        "decision": "bat"
+      },
+      "playerOfMatch": "KL Gordon"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557560"
+    },
+    "id": "evt_cricket_13461"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "Zimbabwe vs Netherlands",
+    "participants": [
+      "cricket_team_zimbabwe",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 19",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Zimbabwe won by 33 runs",
+      "toss": {
+        "winner": "Zimbabwe",
+        "decision": "bat"
+      },
+      "playerOfMatch": "K Ndlovu"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557561"
+    },
+    "id": "evt_cricket_13462"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-18T00:00:00Z",
+    "title": "Bangladesh vs Thailand",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 20",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Bangladesh won by 3 runs",
+      "toss": {
+        "winner": "Thailand",
+        "decision": "field"
+      },
+      "playerOfMatch": "Nigar Sultana"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557562"
+    },
+    "id": "evt_cricket_13463"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-19T00:00:00Z",
+    "title": "New Zealand vs India",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "India tour of New Zealand, Match 1",
+      "venue": "Basin Reserve, Wellington",
+      "result": "Match drawn",
+      "toss": {
+        "winner": "India",
+        "decision": "field"
+      },
+      "playerOfMatch": "HM Nicholls",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539442"
+    },
+    "id": "evt_cricket_13414"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-20T00:00:00Z",
+    "title": "Scotland vs Netherlands",
+    "participants": [
+      "cricket_team_scotland",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 1",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Netherlands won by 7 wickets",
+      "toss": {
+        "winner": "Netherlands",
+        "decision": "field"
+      },
+      "playerOfMatch": "SL Kalis"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557563"
+    },
+    "id": "evt_cricket_13464"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-20T00:00:00Z",
+    "title": "Zimbabwe vs Sri Lanka",
+    "participants": [
+      "cricket_team_zimbabwe",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 2",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Sri Lanka won by 9 wickets",
+      "toss": {
+        "winner": "Zimbabwe",
+        "decision": "bat"
+      },
+      "playerOfMatch": "WK Dilhari"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557564"
+    },
+    "id": "evt_cricket_13465"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-20T00:00:00Z",
+    "title": "Pakistan vs Ireland",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_ireland"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 3",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Ireland won by 9 wickets",
+      "toss": {
+        "winner": "Pakistan",
+        "decision": "bat"
+      },
+      "playerOfMatch": "GH Lewis"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557565"
+    },
+    "id": "evt_cricket_13466"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-20T00:00:00Z",
+    "title": "Malaysia vs Indonesia",
+    "participants": [
+      "cricket_team_malaysia",
+      "cricket_team_indonesia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 1",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Indonesia won by 7 wickets",
+      "toss": {
+        "winner": "Indonesia",
+        "decision": "field"
+      },
+      "playerOfMatch": "DAL Paramitha"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562325"
+    },
+    "id": "evt_cricket_13488"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-21T00:00:00Z",
+    "title": "England vs Australia",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "England tour of Australia, Match 1",
+      "venue": "Melbourne Cricket Ground",
+      "result": "Australia won by 3 wickets",
+      "toss": {
+        "winner": "Australia",
+        "decision": "field"
+      },
+      "playerOfMatch": "Nikhil Chaudhary"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528706"
+    },
+    "id": "evt_cricket_13432"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-21T00:00:00Z",
+    "title": "Indonesia vs China",
+    "participants": [
+      "cricket_team_indonesia",
+      "cricket_team_china"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 2",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Indonesia won by 3 runs",
+      "toss": {
+        "winner": "China",
+        "decision": "field"
+      },
+      "playerOfMatch": "NLKWR Dewi"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562326"
+    },
+    "id": "evt_cricket_13489"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-11-22T00:00:00Z",
+    "title": "United Arab Emirates vs Nepal",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_nepal"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Asia Cup Rising Stars (50 Overs), Match 7",
+      "venue": "University of Doha for Science and Technology",
+      "result": "Nepal won by 6 wickets",
+      "toss": {
+        "winner": "Nepal",
+        "decision": "field"
+      },
+      "playerOfMatch": "S Lamichhane"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562348"
+    },
+    "id": "evt_cricket_13431"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-22T00:00:00Z",
+    "title": "Netherlands vs Sri Lanka",
+    "participants": [
+      "cricket_team_netherlands",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 4",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Sri Lanka won by 9 wickets",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "field"
+      },
+      "playerOfMatch": "WK Dilhari"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557566"
+    },
+    "id": "evt_cricket_13467"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-22T00:00:00Z",
+    "title": "Scotland vs Pakistan",
+    "participants": [
+      "cricket_team_scotland",
+      "cricket_team_pakistan"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 5",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Pakistan won by 9 wickets",
+      "toss": {
+        "winner": "Pakistan",
+        "decision": "field"
+      },
+      "playerOfMatch": "Muneeba Ali"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557567"
+    },
+    "id": "evt_cricket_13468"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-22T00:00:00Z",
+    "title": "Zimbabwe vs Ireland",
+    "participants": [
+      "cricket_team_zimbabwe",
+      "cricket_team_ireland"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 6",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Ireland won by 3 wickets",
+      "toss": {
+        "winner": "Zimbabwe",
+        "decision": "bat"
+      },
+      "playerOfMatch": "A Hunter"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557568"
+    },
+    "id": "evt_cricket_13469"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-22T00:00:00Z",
+    "title": "China vs Malaysia",
+    "participants": [
+      "cricket_team_china",
+      "cricket_team_malaysia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 3",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Malaysia won by 6 wickets",
+      "toss": {
+        "winner": "Malaysia",
+        "decision": "field"
+      },
+      "playerOfMatch": "Mas Elysa"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562327"
+    },
+    "id": "evt_cricket_13490"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-23T00:00:00Z",
+    "title": "Bangladesh vs South Africa",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "Bangladesh tour of South Africa, Match 2",
+      "venue": "SuperSport Park, Centurion",
+      "result": "South Africa won by an innings and 219 runs",
+      "toss": {
+        "winner": "South Africa",
+        "decision": "field"
+      },
+      "playerOfMatch": "PWA Mulder",
+      "actualDays": 3,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525663"
+    },
+    "id": "evt_cricket_13413"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-23T00:00:00Z",
+    "title": "Sri Lanka vs Pakistan",
+    "participants": [
+      "cricket_team_sri_lanka",
+      "cricket_team_pakistan"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 7",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Sri Lanka won by 4 runs",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "bat"
+      },
+      "playerOfMatch": "I Dulani"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557569"
+    },
+    "id": "evt_cricket_13470"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-23T00:00:00Z",
+    "title": "Scotland vs Zimbabwe",
+    "participants": [
+      "cricket_team_scotland",
+      "cricket_team_zimbabwe"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 8",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Scotland won by 74 runs",
+      "toss": {
+        "winner": "Scotland",
+        "decision": "bat"
+      },
+      "playerOfMatch": "KE Bryce"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557570"
+    },
+    "id": "evt_cricket_13471"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-23T00:00:00Z",
+    "title": "Ireland vs Netherlands",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_netherlands"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy, Match 9",
+      "venue": "Seven Districts Sports Club, Ajman",
+      "result": "Ireland won by 44 runs",
+      "toss": {
+        "winner": "Netherlands",
+        "decision": "field"
+      },
+      "playerOfMatch": "L Maritz"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557571"
+    },
+    "id": "evt_cricket_13472"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-23T00:00:00Z",
+    "title": "Malaysia vs Indonesia",
+    "participants": [
+      "cricket_team_malaysia",
+      "cricket_team_indonesia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 4",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Indonesia won by 6 wickets",
+      "toss": {
+        "winner": "Indonesia",
+        "decision": "field"
+      },
+      "playerOfMatch": "DAL Paramitha"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562328"
+    },
+    "id": "evt_cricket_13491"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-24T00:00:00Z",
+    "title": "Australia vs England",
+    "participants": [
+      "cricket_team_australia",
+      "cricket_team_england"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "England tour of Australia, Match 2",
+      "venue": "People First Stadium, Carrara",
+      "result": "England won by 8 wickets",
+      "toss": {
+        "winner": "Australia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "AHT Donald"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528707"
+    },
+    "id": "evt_cricket_13433"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-24T00:00:00Z",
+    "title": "Indonesia vs China",
+    "participants": [
+      "cricket_team_indonesia",
+      "cricket_team_china"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 5",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Indonesia won by 91 runs",
+      "toss": {
+        "winner": "China",
+        "decision": "field"
+      },
+      "playerOfMatch": "M Corazon"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562329"
+    },
+    "id": "evt_cricket_13492"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-25T00:00:00Z",
+    "title": "Ireland vs Sri Lanka",
+    "participants": [
+      "cricket_team_ireland",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "ICC Women's Emerging Nations Trophy",
+      "venue": "Karwan Sports Club Cricket Ground, Ajman",
+      "result": "Sri Lanka won by 6 wickets",
+      "toss": {
+        "winner": "Sri Lanka",
+        "decision": "field"
+      },
+      "playerOfMatch": "S Sandeepani"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1557572"
+    },
+    "id": "evt_cricket_13473"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-25T00:00:00Z",
+    "title": "Malaysia vs China",
+    "participants": [
+      "cricket_team_malaysia",
+      "cricket_team_china"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series, Match 6",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Malaysia won by 11 runs",
+      "toss": {
+        "winner": "China",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562330"
+    },
+    "id": "evt_cricket_13493"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-11-27T00:00:00Z",
+    "title": "New Zealand vs India",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "India tour of New Zealand, Match 2",
+      "venue": "Hagley Oval, Christchurch",
+      "result": "Match drawn",
+      "toss": {
+        "winner": "India",
+        "decision": "field"
+      },
+      "playerOfMatch": "R Ravindra",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539443"
+    },
+    "id": "evt_cricket_13415"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-27T00:00:00Z",
+    "title": "Australia vs England",
+    "participants": [
+      "cricket_team_australia",
+      "cricket_team_england"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "England tour of Australia, Match 3",
+      "venue": "Brisbane Cricket Ground",
+      "result": "England won by 7 wickets (D/L)",
+      "toss": {
+        "winner": "England",
+        "decision": "field"
+      },
+      "playerOfMatch": "J Overton"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528708"
+    },
+    "id": "evt_cricket_13434"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-11-27T00:00:00Z",
+    "title": "Malaysia vs Indonesia",
+    "participants": [
+      "cricket_team_malaysia",
+      "cricket_team_indonesia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Malaysia Women's T20I Tri-Series",
+      "venue": "Bayuemas Oval, Kuala Lumpur",
+      "result": "Indonesia won by 8 wickets",
+      "toss": {
+        "winner": "Indonesia",
+        "decision": "field"
+      },
+      "playerOfMatch": "NLKWR Dewi"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1562331"
+    },
+    "id": "evt_cricket_13494"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-11-29T00:00:00Z",
+    "title": "England vs Australia",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "England tour of Australia, Match 4",
+      "venue": "Sydney Cricket Ground",
+      "result": "England won by 7 runs",
+      "toss": {
+        "winner": "England",
+        "decision": "bat"
+      },
+      "playerOfMatch": "MR Marsh"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528709"
+    },
+    "id": "evt_cricket_13435"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-01T00:00:00Z",
+    "title": "Bangladesh vs South Africa",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Bangladesh tour of South Africa, Match 1",
+      "venue": "Buffalo Park, KuGumpo City",
+      "result": "South Africa won by 6 wickets",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "bat"
+      },
+      "playerOfMatch": "D Jansen"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525664"
+    },
+    "id": "evt_cricket_13419"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-02T00:00:00Z",
+    "title": "Australia vs England",
+    "participants": [
+      "cricket_team_australia",
+      "cricket_team_england"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "England tour of Australia, Match 5",
+      "venue": "Manuka Oval, Canberra",
+      "result": "Australia won by 33 runs",
+      "toss": {
+        "winner": "Australia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "MR Marsh"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528710"
+    },
+    "id": "evt_cricket_13436"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-04T00:00:00Z",
+    "title": "South Africa vs Bangladesh",
+    "participants": [
+      "cricket_team_south_africa",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Bangladesh tour of South Africa, Match 2",
+      "venue": "St George's Park, Gqeberha",
+      "result": "South Africa won by 123 runs",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "field"
+      },
+      "playerOfMatch": "T Stubbs"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525665"
+    },
+    "id": "evt_cricket_13420"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-04T00:00:00Z",
+    "title": "Nepal vs Italy",
+    "participants": [
+      "cricket_team_nepal",
+      "cricket_team_italy"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 1",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Italy won by 7 wickets",
+      "toss": {
+        "winner": "Italy",
+        "decision": "field"
+      },
+      "playerOfMatch": "WL Madsen"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561100"
+    },
+    "id": "evt_cricket_13429"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-04T00:00:00Z",
+    "title": "Namibia vs Uganda",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 2",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Namibia won by 108 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "L Steenkamp"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561101"
+    },
+    "id": "evt_cricket_13430"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-04T00:00:00Z",
+    "title": "Maldives vs Thailand",
+    "participants": [
+      "cricket_team_maldives",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 2",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Thailand won by 6 wickets",
+      "toss": {
+        "winner": "Maldives",
+        "decision": "bat"
+      },
+      "playerOfMatch": "N Senamontree"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565442"
+    },
+    "id": "evt_cricket_13443"
   }
 ]

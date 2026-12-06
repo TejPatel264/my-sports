@@ -200,6 +200,11 @@
     "name": "Eswatini"
   },
   {
+    "id": "cricket_team_falkland_islands",
+    "sportId": "cricket",
+    "name": "Falkland Islands"
+  },
+  {
     "id": "cricket_team_fiji",
     "sportId": "cricket",
     "name": "Fiji"
