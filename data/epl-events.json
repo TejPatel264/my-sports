@@ -3296,7 +3296,7 @@
       "homeTeam": "team_newcastle_united",
       "awayTeam": "team_sunderland",
       "venue": null,
-      "result": null
+      "result": "0-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3319,7 +3319,7 @@
       "homeTeam": "team_everton",
       "awayTeam": "team_fulham",
       "venue": null,
-      "result": null
+      "result": "2-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3342,7 +3342,7 @@
       "homeTeam": "team_tottenham_hotspur",
       "awayTeam": "team_arsenal",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
