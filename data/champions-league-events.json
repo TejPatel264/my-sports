@@ -1670,7 +1670,7 @@
       "homeTeam": "team_villarreal",
       "awayTeam": "team_sabah_fk",
       "venue": null,
-      "result": null
+      "result": "4-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1693,7 +1693,7 @@
       "homeTeam": "team_viking_fk",
       "awayTeam": "team_feyenoord",
       "venue": null,
-      "result": null
+      "result": "3-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1716,7 +1716,7 @@
       "homeTeam": "team_barcelona",
       "awayTeam": "team_manchester_city",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1739,7 +1739,7 @@
       "homeTeam": "team_aston_villa",
       "awayTeam": "team_paris_saint_germain",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1762,7 +1762,7 @@
       "homeTeam": "team_bayern_munich",
       "awayTeam": "team_slavia_prague",
       "venue": null,
-      "result": null
+      "result": "3-5"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1785,7 +1785,7 @@
       "homeTeam": "team_napoli",
       "awayTeam": "team_club_brugge",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1808,7 +1808,7 @@
       "homeTeam": "team_roma",
       "awayTeam": "team_sporting_cp",
       "venue": null,
-      "result": null
+      "result": "0-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1831,7 +1831,7 @@
       "homeTeam": "team_manchester_united",
       "awayTeam": "team_rb_leipzig",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1854,7 +1854,7 @@
       "homeTeam": "team_real_betis",
       "awayTeam": "team_como",
       "venue": null,
-      "result": null
+      "result": "0-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1877,7 +1877,7 @@
       "homeTeam": "team_arsenal",
       "awayTeam": "team_real_madrid",
       "venue": null,
-      "result": null
+      "result": "2-4"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1900,7 +1900,7 @@
       "homeTeam": "team_borussia_dortmund",
       "awayTeam": "team_inter_milan",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1923,7 +1923,7 @@
       "homeTeam": "team_psv_eindhoven",
       "awayTeam": "team_atletico_madrid",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1946,7 +1946,7 @@
       "homeTeam": "team_liverpool",
       "awayTeam": "team_porto",
       "venue": null,
-      "result": null
+      "result": "1-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -1969,7 +1969,7 @@
       "homeTeam": "team_lens",
       "awayTeam": "team_bodo_glimt",
       "venue": null,
-      "result": null
+      "result": "4-0"
     },
     "dataQuality": "verified",
     "externalIds": {
