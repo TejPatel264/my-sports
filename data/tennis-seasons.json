@@ -3770,6 +3770,11 @@
     "label": "2025"
   },
   {
+    "id": "tennis_atp_next_gen_atp_finals_2026",
+    "competitionId": "tennis_atp_next_gen_atp_finals",
+    "label": "2026"
+  },
+  {
     "id": "tennis_atp_next_gen_finals_2024",
     "competitionId": "tennis_atp_next_gen_finals",
     "label": "2024"

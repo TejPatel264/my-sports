@@ -4110,6 +4110,11 @@
     "name": "Jan Choinski"
   },
   {
+    "id": "tennis_player_atp_K0JH",
+    "sportId": "tennis",
+    "name": "Jan Kumstat"
+  },
+  {
     "id": "tennis_player_atp_Z423",
     "sportId": "tennis",
     "name": "Jan Zielinski"
@@ -7488,6 +7493,11 @@
     "id": "tennis_player_wta_222458",
     "sportId": "tennis",
     "name": "Pia Lovric"
+  },
+  {
+    "id": "tennis_player_atp_B0VX",
+    "sportId": "tennis",
+    "name": "Pierluigi Basile"
   },
   {
     "id": "tennis_player_atp_H996",

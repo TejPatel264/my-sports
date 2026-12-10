@@ -943720,5 +943720,109 @@
       "tmlMatchId": "atp_2026-M-DC-2026-FLS-M-ITA-ESP-01_2"
     },
     "id": "evt_tennis_036297"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_next_gen_atp_finals",
+    "seasonId": "tennis_atp_next_gen_atp_finals_2026",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Moise Kouame vs Pierluigi Basile",
+    "participants": [
+      "tennis_player_atp_K0O4",
+      "tennis_player_atp_B0VX"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "A",
+      "winner": "tennis_player_atp_K0O4",
+      "loser": "tennis_player_atp_B0VX",
+      "score": "2-4 2-4 4-1 4-3(9) 4-3(7)",
+      "durationMinutes": 135
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-7696_1"
+    },
+    "id": "evt_tennis_036298"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_next_gen_atp_finals",
+    "seasonId": "tennis_atp_next_gen_atp_finals_2026",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Jan Kumstat vs Rei Sakamoto",
+    "participants": [
+      "tennis_player_atp_K0JH",
+      "tennis_player_atp_S0UV"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "A",
+      "winner": "tennis_player_atp_K0JH",
+      "loser": "tennis_player_atp_S0UV",
+      "score": "4-1 4-1 4-1",
+      "durationMinutes": 49
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-7696_2"
+    },
+    "id": "evt_tennis_036299"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_next_gen_atp_finals",
+    "seasonId": "tennis_atp_next_gen_atp_finals_2026",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Darwin Blanch vs Federico Cina",
+    "participants": [
+      "tennis_player_atp_B0NO",
+      "tennis_player_atp_C0NB"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "A",
+      "winner": "tennis_player_atp_B0NO",
+      "loser": "tennis_player_atp_C0NB",
+      "score": "2-4 4-2 4-2 4-3(5)",
+      "durationMinutes": 100
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-7696_3"
+    },
+    "id": "evt_tennis_036300"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_next_gen_atp_finals",
+    "seasonId": "tennis_atp_next_gen_atp_finals_2026",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Martin Landaluce vs Joel Schwaerzler",
+    "participants": [
+      "tennis_player_atp_L0IL",
+      "tennis_player_atp_S0WT"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "A",
+      "winner": "tennis_player_atp_L0IL",
+      "loser": "tennis_player_atp_S0WT",
+      "score": "4-1 4-2 4-2",
+      "durationMinutes": 68
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-7696_4"
+    },
+    "id": "evt_tennis_036301"
   }
 ]
