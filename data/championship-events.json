@@ -5534,7 +5534,7 @@
       "homeTeam": "team_bolton_wanderers",
       "awayTeam": "team_wrexham",
       "venue": null,
-      "result": "0-0"
+      "result": null
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5557,7 +5557,7 @@
       "homeTeam": "team_preston_north_end",
       "awayTeam": "team_middlesbrough",
       "venue": null,
-      "result": null
+      "result": "1-3"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5580,7 +5580,7 @@
       "homeTeam": "team_queens_park_rangers",
       "awayTeam": "team_watford",
       "venue": null,
-      "result": null
+      "result": "3-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5603,7 +5603,7 @@
       "homeTeam": "team_stoke_city",
       "awayTeam": "team_west_bromwich_albion",
       "venue": null,
-      "result": null
+      "result": "1-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5626,7 +5626,7 @@
       "homeTeam": "team_charlton_athletic",
       "awayTeam": "team_swansea_city",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5649,7 +5649,7 @@
       "homeTeam": "team_west_ham_united",
       "awayTeam": "team_bristol_city",
       "venue": null,
-      "result": null
+      "result": "2-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5672,7 +5672,7 @@
       "homeTeam": "team_blackburn_rovers",
       "awayTeam": "team_derby_county",
       "venue": null,
-      "result": null
+      "result": "0-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5695,7 +5695,7 @@
       "homeTeam": "team_portsmouth",
       "awayTeam": "team_birmingham_city",
       "venue": null,
-      "result": null
+      "result": "0-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5718,7 +5718,7 @@
       "homeTeam": "team_sheffield_united",
       "awayTeam": "team_burnley",
       "venue": null,
-      "result": null
+      "result": "3-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5741,7 +5741,7 @@
       "homeTeam": "team_wolverhampton_wanderers",
       "awayTeam": "team_millwall",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5764,7 +5764,7 @@
       "homeTeam": "team_cardiff_city",
       "awayTeam": "team_southampton",
       "venue": null,
-      "result": null
+      "result": "4-1"
     },
     "dataQuality": "verified",
     "externalIds": {
