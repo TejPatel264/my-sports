@@ -1455,6 +1455,11 @@
     "label": "2026"
   },
   {
+    "id": "test_cricket_women_2026_27",
+    "competitionId": "test_cricket_women",
+    "label": "2026/27"
+  },
+  {
     "id": "vitality_blast_men_2014",
     "competitionId": "vitality_blast_men",
     "label": "2014"

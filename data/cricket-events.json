@@ -379690,5 +379690,875 @@
       "cricsheetId": "1565442"
     },
     "id": "evt_cricket_13443"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-05T00:00:00Z",
+    "title": "Jersey vs United Arab Emirates",
+    "participants": [
+      "cricket_team_jersey",
+      "cricket_team_united_arab_emirates"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 3",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "United Arab Emirates won by 8 wickets",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "field"
+      },
+      "playerOfMatch": "Aayan Afzal Khan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561102"
+    },
+    "id": "evt_cricket_13497"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-05T00:00:00Z",
+    "title": "Canada vs Kuwait",
+    "participants": [
+      "cricket_team_canada",
+      "cricket_team_kuwait"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 4",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Kuwait won by 3 wickets",
+      "toss": {
+        "winner": "Kuwait",
+        "decision": "field"
+      },
+      "playerOfMatch": "Meet Bhavsar"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561103"
+    },
+    "id": "evt_cricket_13498"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-05T00:00:00Z",
+    "title": "Bhutan vs Bahrain",
+    "participants": [
+      "cricket_team_bhutan",
+      "cricket_team_bahrain"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 3",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Bahrain won by 8 wickets",
+      "toss": {
+        "winner": "Bahrain",
+        "decision": "field"
+      },
+      "playerOfMatch": "Asif Javed"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565443"
+    },
+    "id": "evt_cricket_13513"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-06T00:00:00Z",
+    "title": "Nepal vs Uganda",
+    "participants": [
+      "cricket_team_nepal",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 5",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Nepal won by 66 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "K Bhurtel"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561104"
+    },
+    "id": "evt_cricket_13499"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-06T00:00:00Z",
+    "title": "Namibia vs Italy",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_italy"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 6",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Namibia won by 159 runs",
+      "toss": {
+        "winner": "Italy",
+        "decision": "field"
+      },
+      "playerOfMatch": "JN Frylinck"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561105"
+    },
+    "id": "evt_cricket_13500"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-07T00:00:00Z",
+    "title": "Bangladesh vs South Africa",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Bangladesh tour of South Africa, Match 3",
+      "venue": "Newlands, Cape Town",
+      "result": "South Africa won by 3 wickets",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "bat"
+      },
+      "playerOfMatch": "T Stubbs"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525666"
+    },
+    "id": "evt_cricket_13496"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-07T00:00:00Z",
+    "title": "Kuwait vs Jersey",
+    "participants": [
+      "cricket_team_kuwait",
+      "cricket_team_jersey"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 7",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Jersey won by 4 wickets",
+      "toss": {
+        "winner": "Kuwait",
+        "decision": "bat"
+      },
+      "playerOfMatch": "C Brennan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561106"
+    },
+    "id": "evt_cricket_13501"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-07T00:00:00Z",
+    "title": "United Arab Emirates vs Canada",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_canada"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 8",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Canada won by 2 wickets",
+      "toss": {
+        "winner": "Canada",
+        "decision": "field"
+      },
+      "playerOfMatch": "Ali Nadeem"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561107"
+    },
+    "id": "evt_cricket_13502"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-07T00:00:00Z",
+    "title": "Maldives vs Bahrain",
+    "participants": [
+      "cricket_team_maldives",
+      "cricket_team_bahrain"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 5",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Bahrain won by 10 wickets",
+      "toss": {
+        "winner": "Maldives",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Asif Ali"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565445"
+    },
+    "id": "evt_cricket_13514"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-07T00:00:00Z",
+    "title": "Bhutan vs Thailand",
+    "participants": [
+      "cricket_team_bhutan",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 6",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Thailand won by 4 wickets",
+      "toss": {
+        "winner": "Thailand",
+        "decision": "field"
+      },
+      "playerOfMatch": "C Chatphaisan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565446"
+    },
+    "id": "evt_cricket_13515"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-08T00:00:00Z",
+    "title": "Bhutan vs Maldives",
+    "participants": [
+      "cricket_team_bhutan",
+      "cricket_team_maldives"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 8",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Bhutan won by 26 runs (D/L)",
+      "toss": {
+        "winner": "Maldives",
+        "decision": "field"
+      },
+      "playerOfMatch": "RM Dorji"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565448"
+    },
+    "id": "evt_cricket_13516"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-12-08T00:00:00Z",
+    "title": "Pakistan vs West Indies",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_west_indies"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Pakistan Women tour of West Indies, Match 1",
+      "venue": "Windsor Park, Roseau",
+      "result": "West Indies won by 6 wickets",
+      "toss": {
+        "winner": "West Indies",
+        "decision": "field"
+      },
+      "playerOfMatch": "JKC Claxton"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1564608"
+    },
+    "id": "evt_cricket_13524"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_women",
+    "seasonId": "test_cricket_women_2026_27",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "South Africa vs India",
+    "participants": [
+      "cricket_team_south_africa",
+      "cricket_team_india"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "India Women tour of South Africa",
+      "venue": "St George's Park, Gqeberha",
+      "result": "Match drawn",
+      "toss": {
+        "winner": "South Africa",
+        "decision": "bat"
+      },
+      "playerOfMatch": "H Kaur",
+      "actualDays": 4,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1543896"
+    },
+    "id": "evt_cricket_13495"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Canada vs Italy",
+    "participants": [
+      "cricket_team_canada",
+      "cricket_team_italy"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 9",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Italy won by 6 wickets",
+      "toss": {
+        "winner": "Italy",
+        "decision": "field"
+      },
+      "playerOfMatch": "JT Smuts"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561108"
+    },
+    "id": "evt_cricket_13503"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Uganda vs Jersey",
+    "participants": [
+      "cricket_team_uganda",
+      "cricket_team_jersey"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 10",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Uganda won by 32 runs",
+      "toss": {
+        "winner": "Jersey",
+        "decision": "field"
+      },
+      "playerOfMatch": "Raghav Dhawan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561109"
+    },
+    "id": "evt_cricket_13504"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Singapore vs Uzbekistan",
+    "participants": [
+      "cricket_team_singapore",
+      "cricket_team_uzbekistan"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Uzbekistan tour of Singapore, Match 1",
+      "venue": "Singapore National Cricket Ground",
+      "result": "Singapore won by 119 runs",
+      "toss": {
+        "winner": "Singapore",
+        "decision": "bat"
+      },
+      "playerOfMatch": "A Kappala"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1564828"
+    },
+    "id": "evt_cricket_13512"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-09T00:00:00Z",
+    "title": "Thailand vs Bahrain",
+    "participants": [
+      "cricket_team_thailand",
+      "cricket_team_bahrain"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series, Match 9",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Bahrain won by 6 wickets",
+      "toss": {
+        "winner": "Bahrain",
+        "decision": "field"
+      },
+      "playerOfMatch": "Imran Khan"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565449"
+    },
+    "id": "evt_cricket_13517"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "Nepal vs United Arab Emirates",
+    "participants": [
+      "cricket_team_nepal",
+      "cricket_team_united_arab_emirates"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 11",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Nepal won by 64 runs",
+      "toss": {
+        "winner": "United Arab Emirates",
+        "decision": "field"
+      },
+      "playerOfMatch": "LN Rajbanshi"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561110"
+    },
+    "id": "evt_cricket_13505"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "Namibia vs Kuwait",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_kuwait"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 12",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Namibia won by 240 runs",
+      "toss": {
+        "winner": "Namibia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "M van Lingen"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561111"
+    },
+    "id": "evt_cricket_13506"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "Bangladesh vs South Africa",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Bangladesh tour of South Africa, Match 1",
+      "venue": "Diamond Oval, Kimberley",
+      "result": "South Africa won by 7 wickets",
+      "toss": {
+        "winner": "South Africa",
+        "decision": "field"
+      },
+      "playerOfMatch": "J Hermann"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525667"
+    },
+    "id": "evt_cricket_13509"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "Cambodia vs Indonesia",
+    "participants": [
+      "cricket_team_cambodia",
+      "cricket_team_indonesia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Cambodia tour of Indonesia, Match 1",
+      "venue": "Udayana Cricket Ground, Bali",
+      "result": "Indonesia won by 10 wickets",
+      "toss": {
+        "winner": "Indonesia",
+        "decision": "field"
+      },
+      "playerOfMatch": "GA Priandana"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565669"
+    },
+    "id": "evt_cricket_13519"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "New Zealand vs Bangladesh",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Bangladesh Women tour of New Zealand, Match 1",
+      "venue": "Saxton Oval, Nelson",
+      "result": "New Zealand won by 64 runs (D/L)",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "field"
+      },
+      "playerOfMatch": "IG Sharp"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539521"
+    },
+    "id": "evt_cricket_13522"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-12-10T00:00:00Z",
+    "title": "Pakistan vs West Indies",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_west_indies"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Pakistan Women tour of West Indies, Match 2",
+      "venue": "Windsor Park, Roseau",
+      "result": "Pakistan won by 3 runs",
+      "toss": {
+        "winner": "West Indies",
+        "decision": "field"
+      },
+      "playerOfMatch": "Sadaf Shamas"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1564609"
+    },
+    "id": "evt_cricket_13525"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-11T00:00:00Z",
+    "title": "Bhutan vs Thailand",
+    "participants": [
+      "cricket_team_bhutan",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Gelephu Men's T20I Series",
+      "venue": "Gelephu International Cricket Ground",
+      "result": "Bhutan won by 29 runs",
+      "toss": {
+        "winner": "Bhutan",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Namgay Thinley"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565452"
+    },
+    "id": "evt_cricket_13518"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-11T00:00:00Z",
+    "title": "Indonesia vs Cambodia",
+    "participants": [
+      "cricket_team_indonesia",
+      "cricket_team_cambodia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Cambodia tour of Indonesia, Match 2",
+      "venue": "Udayana Cricket Ground, Bali",
+      "result": "Indonesia won by 56 runs",
+      "toss": {
+        "winner": "Cambodia",
+        "decision": "field"
+      },
+      "playerOfMatch": "KD Kesuma"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565670"
+    },
+    "id": "evt_cricket_13520"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-11T00:00:00Z",
+    "title": "Cambodia vs Indonesia",
+    "participants": [
+      "cricket_team_cambodia",
+      "cricket_team_indonesia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Cambodia tour of Indonesia, Match 3",
+      "venue": "Udayana Cricket Ground, Bali",
+      "result": "Indonesia won by 7 wickets",
+      "toss": {
+        "winner": "Cambodia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "IK Gamantika"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1565671"
+    },
+    "id": "evt_cricket_13521"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-12T00:00:00Z",
+    "title": "Jersey vs Nepal",
+    "participants": [
+      "cricket_team_jersey",
+      "cricket_team_nepal"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 13",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Nepal won by 3 wickets",
+      "toss": {
+        "winner": "Jersey",
+        "decision": "bat"
+      },
+      "playerOfMatch": "Basir Ahamad"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561112"
+    },
+    "id": "evt_cricket_13507"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-12T00:00:00Z",
+    "title": "Namibia vs Canada",
+    "participants": [
+      "cricket_team_namibia",
+      "cricket_team_canada"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 14",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Canada won by 6 wickets",
+      "toss": {
+        "winner": "Canada",
+        "decision": "field"
+      },
+      "playerOfMatch": "Ali Nadeem"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561113"
+    },
+    "id": "evt_cricket_13508"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-12T00:00:00Z",
+    "title": "South Africa vs Bangladesh",
+    "participants": [
+      "cricket_team_south_africa",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Bangladesh tour of South Africa, Match 2",
+      "venue": "Willowmoore Park, Benoni",
+      "result": "No result",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "field"
+      },
+      "playerOfMatch": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525668"
+    },
+    "id": "evt_cricket_13510"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-12T00:00:00Z",
+    "title": "Gambia vs Mali",
+    "participants": [
+      "cricket_team_gambia",
+      "cricket_team_mali"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Mali tour of Gambia, Match 1",
+      "venue": "MRC Cricket Oval, Serrekunda",
+      "result": "Gambia won by 64 runs",
+      "toss": {
+        "winner": "Gambia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "David Demba"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1563762"
+    },
+    "id": "evt_cricket_13511"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_women",
+    "seasonId": "t20i_cricket_women_2026_27",
+    "date": "2026-12-12T00:00:00Z",
+    "title": "New Zealand vs Bangladesh",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_bangladesh"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Bangladesh Women tour of New Zealand, Match 2",
+      "venue": "Saxton Oval, Nelson",
+      "result": "New Zealand won by 65 runs",
+      "toss": {
+        "winner": "Bangladesh",
+        "decision": "field"
+      },
+      "playerOfMatch": "ML Green"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539522"
+    },
+    "id": "evt_cricket_13523"
   }
 ]
