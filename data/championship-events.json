@@ -5534,7 +5534,7 @@
       "homeTeam": "team_bolton_wanderers",
       "awayTeam": "team_wrexham",
       "venue": null,
-      "result": null
+      "result": "1-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -5787,7 +5787,7 @@
       "homeTeam": "team_lincoln_city",
       "awayTeam": "team_norwich_city",
       "venue": null,
-      "result": null
+      "result": "2-2"
     },
     "dataQuality": "verified",
     "externalIds": {

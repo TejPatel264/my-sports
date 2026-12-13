@@ -3365,7 +3365,7 @@
       "homeTeam": "team_liverpool",
       "awayTeam": "team_leeds_united",
       "venue": null,
-      "result": null,
+      "result": "0-0",
       "kind": "football_match"
     },
     "dataQuality": "verified",
@@ -3388,7 +3388,7 @@
       "homeTeam": "team_ipswich_town",
       "awayTeam": "team_newcastle_united",
       "venue": null,
-      "result": null
+      "result": "0-3"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3411,7 +3411,7 @@
       "homeTeam": "team_fulham",
       "awayTeam": "team_brentford",
       "venue": null,
-      "result": null
+      "result": "0-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3434,7 +3434,7 @@
       "homeTeam": "team_manchester_city",
       "awayTeam": "team_chelsea",
       "venue": null,
-      "result": null,
+      "result": "3-3",
       "kind": "football_match"
     },
     "dataQuality": "verified",
@@ -3457,7 +3457,7 @@
       "homeTeam": "team_sunderland",
       "awayTeam": "team_nottingham_forest",
       "venue": null,
-      "result": null
+      "result": "2-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3480,7 +3480,7 @@
       "homeTeam": "team_brighton_and_hove_albion",
       "awayTeam": "team_everton",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3503,7 +3503,7 @@
       "homeTeam": "team_arsenal",
       "awayTeam": "team_afc_bournemouth",
       "venue": null,
-      "result": null
+      "result": "4-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3526,7 +3526,7 @@
       "homeTeam": "team_coventry_city",
       "awayTeam": "team_aston_villa",
       "venue": null,
-      "result": null
+      "result": "0-6"
     },
     "dataQuality": "verified",
     "externalIds": {
