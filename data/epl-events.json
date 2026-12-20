@@ -3595,7 +3595,7 @@
       "homeTeam": "team_brentford",
       "awayTeam": "team_newcastle_united",
       "venue": null,
-      "result": null
+      "result": "1-4"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3618,7 +3618,7 @@
       "homeTeam": "team_leeds_united",
       "awayTeam": "team_fulham",
       "venue": null,
-      "result": null
+      "result": "3-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3641,7 +3641,7 @@
       "homeTeam": "team_manchester_city",
       "awayTeam": "team_hull_city",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3664,7 +3664,7 @@
       "homeTeam": "team_afc_bournemouth",
       "awayTeam": "team_coventry_city",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3687,7 +3687,7 @@
       "homeTeam": "team_liverpool",
       "awayTeam": "team_tottenham_hotspur",
       "venue": null,
-      "result": null,
+      "result": "2-1",
       "kind": "football_match"
     },
     "dataQuality": "verified",
