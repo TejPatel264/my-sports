@@ -3710,7 +3710,7 @@
       "homeTeam": "team_nottingham_forest",
       "awayTeam": "team_everton",
       "venue": null,
-      "result": null
+      "result": "2-1"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3733,7 +3733,7 @@
       "homeTeam": "team_brighton_and_hove_albion",
       "awayTeam": "team_ipswich_town",
       "venue": null,
-      "result": null
+      "result": "4-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3756,7 +3756,7 @@
       "homeTeam": "team_sunderland",
       "awayTeam": "team_crystal_palace",
       "venue": null,
-      "result": null
+      "result": "2-2"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -3779,7 +3779,7 @@
       "homeTeam": "team_arsenal",
       "awayTeam": "team_manchester_united",
       "venue": null,
-      "result": null
+      "result": "3-2"
     },
     "dataQuality": "verified",
     "externalIds": {
