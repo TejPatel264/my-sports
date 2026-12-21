@@ -77143,6 +77143,58 @@
   },
   {
     "sportId": "tennis",
+    "competitionId": "tennis_wta_gippsland_trophy",
+    "seasonId": "tennis_wta_gippsland_trophy_2021",
+    "date": "2021-01-31T00:00:00Z",
+    "title": "Caty McNally vs Sara Sorribes Tormo",
+    "participants": [
+      "tennis_player_wta_216083",
+      "tennis_player_wta_204427"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "R64",
+      "surface": "Hard",
+      "tournamentLevel": "500",
+      "winner": "tennis_player_wta_216083",
+      "loser": "tennis_player_wta_204427",
+      "score": "6-2 6-7(3) 6-3",
+      "durationMinutes": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "wta_2021-2029_52"
+    },
+    "id": "evt_tennis_036313"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_wta_gippsland_trophy",
+    "seasonId": "tennis_wta_gippsland_trophy_2021",
+    "date": "2021-01-31T00:00:00Z",
+    "title": "Karolina Muchova vs Caty McNally",
+    "participants": [
+      "tennis_player_wta_214096",
+      "tennis_player_wta_216083"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "R32",
+      "surface": "Hard",
+      "tournamentLevel": "500",
+      "winner": "tennis_player_wta_214096",
+      "loser": "tennis_player_wta_216083",
+      "score": "6-1 6-1",
+      "durationMinutes": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "wta_2021-2029_53"
+    },
+    "id": "evt_tennis_036314"
+  },
+  {
+    "sportId": "tennis",
     "competitionId": "tennis_atp_great_ocean_road_open",
     "seasonId": "tennis_atp_great_ocean_road_open_2021",
     "date": "2021-02-01T00:00:00Z",
@@ -919462,6 +919514,32 @@
       "tmlMatchId": "wta_2026-1024_31"
     },
     "id": "evt_tennis_034928"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_wta_singapore",
+    "seasonId": "tennis_wta_singapore_2026",
+    "date": "2026-09-21T00:00:00Z",
+    "title": "Talia Gibson vs Tatiana Prozorova",
+    "participants": [
+      "tennis_player_wta_221883",
+      "tennis_player_wta_236955"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "SF",
+      "surface": "Hard",
+      "tournamentLevel": "500",
+      "winner": "tennis_player_wta_221883",
+      "loser": "tennis_player_wta_236955",
+      "score": "W/O",
+      "durationMinutes": null
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "wta_2026-1152_27"
+    },
+    "id": "evt_tennis_036315"
   },
   {
     "sportId": "tennis",
