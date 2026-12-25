@@ -370,9 +370,19 @@
     "label": "2024"
   },
   {
+    "id": "tennis_atp_brisbane_2023",
+    "competitionId": "tennis_atp_brisbane",
+    "label": "2023"
+  },
+  {
     "id": "tennis_atp_brisbane_2024",
     "competitionId": "tennis_atp_brisbane",
     "label": "2024"
+  },
+  {
+    "id": "tennis_atp_brisbane_2025",
+    "competitionId": "tennis_atp_brisbane",
+    "label": "2025"
   },
   {
     "id": "tennis_atp_brisbane_2026",
@@ -3270,6 +3280,11 @@
     "label": "2024"
   },
   {
+    "id": "tennis_atp_hong_kong_2025",
+    "competitionId": "tennis_atp_hong_kong",
+    "label": "2025"
+  },
+  {
     "id": "tennis_atp_hong_kong_2026",
     "competitionId": "tennis_atp_hong_kong",
     "label": "2026"
@@ -4320,6 +4335,11 @@
     "label": "2026"
   },
   {
+    "id": "tennis_atp_united_cup_2022",
+    "competitionId": "tennis_atp_united_cup",
+    "label": "2022"
+  },
+  {
     "id": "tennis_atp_united_cup_2023",
     "competitionId": "tennis_atp_united_cup",
     "label": "2023"
@@ -4328,6 +4348,11 @@
     "id": "tennis_atp_united_cup_2024",
     "competitionId": "tennis_atp_united_cup",
     "label": "2024"
+  },
+  {
+    "id": "tennis_atp_united_cup_2025",
+    "competitionId": "tennis_atp_united_cup",
+    "label": "2025"
   },
   {
     "id": "tennis_atp_united_cup_2026",
@@ -4593,6 +4618,11 @@
     "id": "tennis_wta_auckland_2024",
     "competitionId": "tennis_wta_auckland",
     "label": "2024"
+  },
+  {
+    "id": "tennis_wta_auckland_2025",
+    "competitionId": "tennis_wta_auckland",
+    "label": "2025"
   },
   {
     "id": "tennis_wta_auckland_2026",
@@ -6085,9 +6115,19 @@
     "label": "2020"
   },
   {
+    "id": "tennis_wta_brisbane_2023",
+    "competitionId": "tennis_wta_brisbane",
+    "label": "2023"
+  },
+  {
     "id": "tennis_wta_brisbane_2024",
     "competitionId": "tennis_wta_brisbane",
     "label": "2024"
+  },
+  {
+    "id": "tennis_wta_brisbane_2025",
+    "competitionId": "tennis_wta_brisbane",
+    "label": "2025"
   },
   {
     "id": "tennis_wta_brisbane_2026",
@@ -7873,6 +7913,11 @@
     "id": "tennis_wta_united_cup_2024",
     "competitionId": "tennis_wta_united_cup",
     "label": "2024"
+  },
+  {
+    "id": "tennis_wta_united_cup_2025",
+    "competitionId": "tennis_wta_united_cup",
+    "label": "2025"
   },
   {
     "id": "tennis_wta_us_open_2020",
