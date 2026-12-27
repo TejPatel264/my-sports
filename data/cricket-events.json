@@ -381349,6 +381349,66 @@
   },
   {
     "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-12-17T00:00:00Z",
+    "title": "England vs South Africa",
+    "participants": [
+      "cricket_team_england",
+      "cricket_team_south_africa"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "England tour of South Africa, Match 1",
+      "venue": "Wanderers Stadium, Johannesburg",
+      "result": "England won by 218 runs",
+      "toss": {
+        "winner": "England",
+        "decision": "bat"
+      },
+      "playerOfMatch": "JE Root",
+      "actualDays": 4,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1525671"
+    },
+    "id": "evt_cricket_13568"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "test_cricket_men",
+    "seasonId": "test_cricket_men_2026_27",
+    "date": "2026-12-17T00:00:00Z",
+    "title": "New Zealand vs Australia",
+    "participants": [
+      "cricket_team_new_zealand",
+      "cricket_team_australia"
+    ],
+    "sportData": {
+      "kind": "cricket_test",
+      "matchFormat": "Test",
+      "round": "New Zealand tour of Australia, Match 2",
+      "venue": "Adelaide Oval",
+      "result": "New Zealand won by 77 runs",
+      "toss": {
+        "winner": "New Zealand",
+        "decision": "bat"
+      },
+      "playerOfMatch": "NG Smith",
+      "actualDays": 5,
+      "scheduledDays": 5
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1528712"
+    },
+    "id": "evt_cricket_13569"
+  },
+  {
+    "sportId": "cricket",
     "competitionId": "odi_cricket_men",
     "seasonId": "odi_cricket_men_2026_27",
     "date": "2026-12-18T00:00:00Z",
@@ -381738,5 +381798,285 @@
       "cricsheetId": "1566847"
     },
     "id": "evt_cricket_13565"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "United Arab Emirates vs Namibia",
+    "participants": [
+      "cricket_team_united_arab_emirates",
+      "cricket_team_namibia"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 25",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "United Arab Emirates won by 21 runs",
+      "toss": {
+        "winner": "Namibia",
+        "decision": "field"
+      },
+      "playerOfMatch": "Khuzaima Tanveer"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561124"
+    },
+    "id": "evt_cricket_13570"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "Jersey vs Italy",
+    "participants": [
+      "cricket_team_jersey",
+      "cricket_team_italy"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 26",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Jersey won by 19 runs",
+      "toss": {
+        "winner": "Jersey",
+        "decision": "bat"
+      },
+      "playerOfMatch": "J Sumerauer"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561125"
+    },
+    "id": "evt_cricket_13571"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_women",
+    "seasonId": "odi_cricket_women_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "Australia vs Sri Lanka",
+    "participants": [
+      "cricket_team_australia",
+      "cricket_team_sri_lanka"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Australia Women tour of Sri Lanka, Match 3",
+      "venue": "Rangiri Dambulla International Stadium",
+      "result": "Australia won by 51 runs",
+      "toss": {
+        "winner": "Australia",
+        "decision": "bat"
+      },
+      "playerOfMatch": "P Litchfield"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1563433"
+    },
+    "id": "evt_cricket_13575"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_women",
+    "seasonId": "odi_cricket_women_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "Pakistan vs West Indies",
+    "participants": [
+      "cricket_team_pakistan",
+      "cricket_team_west_indies"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "Pakistan Women tour of West Indies, Match 3",
+      "venue": "Windsor Park, Roseau",
+      "result": "Pakistan won by 46 runs",
+      "toss": {
+        "winner": "West Indies",
+        "decision": "field"
+      },
+      "playerOfMatch": "Umm-e-Hani"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1564613"
+    },
+    "id": "evt_cricket_13576"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "Philippines vs Thailand",
+    "participants": [
+      "cricket_team_philippines",
+      "cricket_team_thailand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Thailand Tri-Nation T20I Series, Match 5",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "result": "Philippines won by 3 runs",
+      "toss": {
+        "winner": "Thailand",
+        "decision": "field"
+      },
+      "playerOfMatch": "AV Lazarus"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1566848"
+    },
+    "id": "evt_cricket_13577"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-20T00:00:00Z",
+    "title": "Singapore vs Philippines",
+    "participants": [
+      "cricket_team_singapore",
+      "cricket_team_philippines"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Thailand Tri-Nation T20I Series, Match 6",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "result": "Philippines won by 6 wickets",
+      "toss": {
+        "winner": "Singapore",
+        "decision": "bat"
+      },
+      "playerOfMatch": "N Tanner"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1566849"
+    },
+    "id": "evt_cricket_13578"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-21T00:00:00Z",
+    "title": "Nepal vs Kuwait",
+    "participants": [
+      "cricket_team_nepal",
+      "cricket_team_kuwait"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 27",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "result": "Nepal won by 210 runs",
+      "toss": {
+        "winner": "Kuwait",
+        "decision": "field"
+      },
+      "playerOfMatch": "Basir Ahamad"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561126"
+    },
+    "id": "evt_cricket_13572"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_men",
+    "seasonId": "odi_cricket_men_2026_27",
+    "date": "2026-12-21T00:00:00Z",
+    "title": "Canada vs Uganda",
+    "participants": [
+      "cricket_team_canada",
+      "cricket_team_uganda"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Cricket World Cup Qualifier Play-off, Match 28",
+      "venue": "Mulpani Cricket Ground",
+      "result": "Canada won by 96 runs",
+      "toss": {
+        "winner": "Uganda",
+        "decision": "field"
+      },
+      "playerOfMatch": "Shivam Sharma"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1561127"
+    },
+    "id": "evt_cricket_13573"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "odi_cricket_women",
+    "seasonId": "odi_cricket_women_2026_27",
+    "date": "2026-12-21T00:00:00Z",
+    "title": "Bangladesh vs New Zealand",
+    "participants": [
+      "cricket_team_bangladesh",
+      "cricket_team_new_zealand"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "ODI",
+      "round": "ICC Women's Championship",
+      "venue": "Bay Oval, Mount Maunganui",
+      "result": "New Zealand won by 7 wickets (D/L)",
+      "toss": {
+        "winner": "New Zealand",
+        "decision": "field"
+      },
+      "playerOfMatch": "ML Green"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1539525"
+    },
+    "id": "evt_cricket_13574"
+  },
+  {
+    "sportId": "cricket",
+    "competitionId": "t20i_cricket_men",
+    "seasonId": "t20i_cricket_men_2026_27",
+    "date": "2026-12-21T00:00:00Z",
+    "title": "Thailand vs Philippines",
+    "participants": [
+      "cricket_team_thailand",
+      "cricket_team_philippines"
+    ],
+    "sportData": {
+      "kind": "cricket_t20",
+      "matchFormat": "T20",
+      "round": "Thailand Tri-Nation T20I Series",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "result": "Thailand won by 20 runs",
+      "toss": {
+        "winner": "Philippines",
+        "decision": "field"
+      },
+      "playerOfMatch": "J Coetzee"
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "cricsheetId": "1566850"
+    },
+    "id": "evt_cricket_13579"
   }
 ]
