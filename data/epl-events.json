@@ -3986,7 +3986,7 @@
       "homeTeam": "team_coventry_city",
       "awayTeam": "team_chelsea",
       "venue": null,
-      "result": null
+      "result": "1-3"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -4009,7 +4009,7 @@
       "homeTeam": "team_manchester_united",
       "awayTeam": "team_nottingham_forest",
       "venue": null,
-      "result": null
+      "result": "2-0"
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -4032,7 +4032,7 @@
       "homeTeam": "team_crystal_palace",
       "awayTeam": "team_arsenal",
       "venue": null,
-      "result": null
+      "result": "1-1"
     },
     "dataQuality": "verified",
     "externalIds": {
