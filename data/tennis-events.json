@@ -35844,7 +35844,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_S483",
       "loser": "tennis_player_atp_GA71",
-      "score": "7-6(5) 5-7 [10-3]",
+      "score": "7-6(5) 5-7 [3-10]",
       "durationMinutes": 95
     },
     "dataQuality": "verified",
@@ -36806,7 +36806,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_G0BY",
       "loser": "tennis_player_atp_D0B5",
-      "score": "6-0 5-7 [10-3]",
+      "score": "6-0 5-7 [3-10]",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -185968,7 +185968,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_E09U",
       "loser": "tennis_player_atp_D0I0",
-      "score": "4-6 6-3 [10-7]",
+      "score": "4-6 6-3 [7-10]",
       "durationMinutes": 86
     },
     "dataQuality": "verified",
@@ -189036,7 +189036,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_Z355",
       "loser": "tennis_player_atp_I186",
-      "score": "7-6(5) 6-7(6) [10-5]",
+      "score": "7-6(5) 6-7(6) 1-0(5)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -189062,7 +189062,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_BK40",
       "loser": "tennis_player_atp_AG37",
-      "score": "6-7(3) 7-5 [10-8]",
+      "score": "6-7(3) 7-5 1-0(8)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -189088,7 +189088,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_RE44",
       "loser": "tennis_player_atp_SM37",
-      "score": "4-6 6-3 [11-9]",
+      "score": "4-6 6-3 1-0(9)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -330086,7 +330086,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_A0IY",
       "loser": "tennis_player_atp_N0DB",
-      "score": "6-2 5-7 [10-8]",
+      "score": "6-2 5-7 [0-1]",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -330866,7 +330866,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_BP79",
       "loser": "tennis_player_atp_O0BQ",
-      "score": "6-4 3-6 [10-3]",
+      "score": "6-4 3-6 [0-1]",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -335338,7 +335338,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_TD51",
       "loser": "tennis_player_atp_TE51",
-      "score": "1-6 7-6(11) [10-8]",
+      "score": "1-6 7-6(11) 1-0(8)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -335364,7 +335364,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_BK40",
       "loser": "tennis_player_atp_AG37",
-      "score": "7-6(11) 4-6 [10-7]",
+      "score": "7-6(11) 4-6 1-0(7)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -335416,7 +335416,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_FB98",
       "loser": "tennis_player_atp_N771",
-      "score": "6-1 4-6 [10-8]",
+      "score": "6-1 4-6 1-0(8)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -335442,7 +335442,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_DH58",
       "loser": "tennis_player_atp_MC10",
-      "score": "5-7 6-3 [10-7]",
+      "score": "5-7 6-3 1-0(7)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -335468,7 +335468,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_RH16",
       "loser": "tennis_player_atp_SM25",
-      "score": "6-4 5-7 [10-7]",
+      "score": "6-4 5-7 1-0(7)",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -372440,7 +372440,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_P0EA",
       "loser": "tennis_player_atp_P0IY",
-      "score": "6-7(3) 6-2 [10-7]",
+      "score": "6-7(3) 6-2 [1-0]",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -523968,7 +523968,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_AG08",
       "loser": "tennis_player_atp_B0LV",
-      "score": "4-6 7-5 [10-7]",
+      "score": "4-6 7-5 [7-10]",
       "durationMinutes": 109
     },
     "dataQuality": "verified",
@@ -525294,7 +525294,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_MO55",
       "loser": "tennis_player_atp_A0JA",
-      "score": "6-3 3-6 [10-8]",
+      "score": "6-3 3-6 [8-10]",
       "durationMinutes": 88
     },
     "dataQuality": "verified",
@@ -525788,7 +525788,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_B0VR",
       "loser": "tennis_player_atp_C0Q0",
-      "score": "6-7(5) 6-4 [10-6]",
+      "score": "6-7(5) 6-4 [6-10]",
       "durationMinutes": 119
     },
     "dataQuality": "verified",
@@ -576254,7 +576254,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_S0S1",
       "loser": "tennis_player_atp_N552",
-      "score": "7-6(7) 6-4 RET",
+      "score": "7-6(7) 6-4",
       "durationMinutes": 109
     },
     "dataQuality": "verified",
@@ -607272,7 +607272,7 @@
       "tournamentLevel": "500",
       "winner": "tennis_player_atp_S0S1",
       "loser": "tennis_player_atp_SU55",
-      "score": "7-6(5) 6-6 DEF",
+      "score": "7-6(5) 6-6 RET",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -632622,7 +632622,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_S0S1",
       "loser": "tennis_player_atp_MM58",
-      "score": "6-7(6) 7-5 [10-7]",
+      "score": "6-7(6) 7-5 1-0(7)",
       "durationMinutes": 123
     },
     "dataQuality": "verified",
@@ -632648,7 +632648,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_Z355",
       "loser": "tennis_player_atp_TD51",
-      "score": "6-7(5) 7-5 [10-5]",
+      "score": "6-7(5) 7-5 1-0(5)",
       "durationMinutes": 154
     },
     "dataQuality": "verified",
@@ -632726,7 +632726,7 @@
       "tournamentLevel": "A",
       "winner": "tennis_player_atp_TD51",
       "loser": "tennis_player_atp_MM58",
-      "score": "3-6 6-4 [10-5]",
+      "score": "3-6 6-4 1-0(5)",
       "durationMinutes": 95
     },
     "dataQuality": "verified",
@@ -672532,7 +672532,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_S0V8",
       "loser": "tennis_player_atp_MN20",
-      "score": "6-7(2) 6-3 [10-8]",
+      "score": "7-6(2) 3-6 [10-8]",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -685676,10 +685676,36 @@
     "competitionId": "tennis_atp_dubai",
     "seasonId": "tennis_atp_dubai_2025",
     "date": "2025-02-24T00:00:00Z",
-    "title": "Roberto Bautista Agut vs Fabian Marozsan",
+    "title": "Stefanos Tsitsipas vs Lorenzo Sonego",
     "participants": [
       "tennis_player_atp_TE51",
       "tennis_player_atp_SU87"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "R32",
+      "surface": "Hard",
+      "tournamentLevel": "500",
+      "winner": "tennis_player_atp_TE51",
+      "loser": "tennis_player_atp_SU87",
+      "score": "7-6(4) 6-3",
+      "durationMinutes": 97
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2025-495_12"
+    },
+    "id": "evt_tennis_013826"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_dubai",
+    "seasonId": "tennis_atp_dubai_2025",
+    "date": "2025-02-24T00:00:00Z",
+    "title": "Roberto Bautista Agut vs Fabian Marozsan",
+    "participants": [
+      "tennis_player_atp_BD06",
+      "tennis_player_atp_M0CI"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685693,9 +685719,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_12"
+      "tmlMatchId": "atp_2025-495_13"
     },
-    "id": "evt_tennis_013826"
+    "id": "evt_tennis_013827"
   },
   {
     "sportId": "tennis",
@@ -685704,8 +685730,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Zizou Bergs vs Aziz Dougaz",
     "participants": [
-      "tennis_player_atp_BD06",
-      "tennis_player_atp_M0CI"
+      "tennis_player_atp_BU13",
+      "tennis_player_atp_DF88"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685719,9 +685745,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_13"
+      "tmlMatchId": "atp_2025-495_14"
     },
-    "id": "evt_tennis_013827"
+    "id": "evt_tennis_013828"
   },
   {
     "sportId": "tennis",
@@ -685730,8 +685756,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Karen Khachanov vs Daniel Evans",
     "participants": [
-      "tennis_player_atp_BU13",
-      "tennis_player_atp_DF88"
+      "tennis_player_atp_KE29",
+      "tennis_player_atp_E687"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685745,9 +685771,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_14"
+      "tmlMatchId": "atp_2025-495_15"
     },
-    "id": "evt_tennis_013828"
+    "id": "evt_tennis_013829"
   },
   {
     "sportId": "tennis",
@@ -685756,8 +685782,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Giovanni Mpetshi Perricard vs Zhizhen Zhang",
     "participants": [
-      "tennis_player_atp_KE29",
-      "tennis_player_atp_E687"
+      "tennis_player_atp_M0GZ",
+      "tennis_player_atp_Z371"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685771,9 +685797,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_15"
+      "tmlMatchId": "atp_2025-495_16"
     },
-    "id": "evt_tennis_013829"
+    "id": "evt_tennis_013830"
   },
   {
     "sportId": "tennis",
@@ -685782,8 +685808,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Alexei Popyrin vs Hady Habib",
     "participants": [
-      "tennis_player_atp_M0GZ",
-      "tennis_player_atp_Z371"
+      "tennis_player_atp_P09Z",
+      "tennis_player_atp_HF80"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685797,9 +685823,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_16"
+      "tmlMatchId": "atp_2025-495_17"
     },
-    "id": "evt_tennis_013830"
+    "id": "evt_tennis_013831"
   },
   {
     "sportId": "tennis",
@@ -685808,8 +685834,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Daniil Medvedev vs Giovanni Mpetshi Perricard",
     "participants": [
-      "tennis_player_atp_P09Z",
-      "tennis_player_atp_HF80"
+      "tennis_player_atp_MM58",
+      "tennis_player_atp_M0GZ"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685823,9 +685849,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_17"
+      "tmlMatchId": "atp_2025-495_18"
     },
-    "id": "evt_tennis_013831"
+    "id": "evt_tennis_013832"
   },
   {
     "sportId": "tennis",
@@ -685834,8 +685860,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Stefanos Tsitsipas vs Karen Khachanov",
     "participants": [
-      "tennis_player_atp_MM58",
-      "tennis_player_atp_M0GZ"
+      "tennis_player_atp_TE51",
+      "tennis_player_atp_KE29"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685849,9 +685875,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_18"
+      "tmlMatchId": "atp_2025-495_19"
     },
-    "id": "evt_tennis_013832"
+    "id": "evt_tennis_013833"
   },
   {
     "sportId": "tennis",
@@ -685860,8 +685886,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Tallon Griekspoor vs Ugo Humbert",
     "participants": [
-      "tennis_player_atp_TE51",
-      "tennis_player_atp_KE29"
+      "tennis_player_atp_GJ37",
+      "tennis_player_atp_HH26"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685875,9 +685901,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_19"
+      "tmlMatchId": "atp_2025-495_20"
     },
-    "id": "evt_tennis_013833"
+    "id": "evt_tennis_013834"
   },
   {
     "sportId": "tennis",
@@ -685886,8 +685912,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Felix Auger-Aliassime vs Nuno Borges",
     "participants": [
-      "tennis_player_atp_GJ37",
-      "tennis_player_atp_HH26"
+      "tennis_player_atp_AG37",
+      "tennis_player_atp_BT72"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685901,9 +685927,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_20"
+      "tmlMatchId": "atp_2025-495_21"
     },
-    "id": "evt_tennis_013834"
+    "id": "evt_tennis_013835"
   },
   {
     "sportId": "tennis",
@@ -685912,8 +685938,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Matteo Berrettini vs Christopher O'Connell",
     "participants": [
-      "tennis_player_atp_AG37",
-      "tennis_player_atp_BT72"
+      "tennis_player_atp_BK40",
+      "tennis_player_atp_O483"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685927,9 +685953,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_21"
+      "tmlMatchId": "atp_2025-495_22"
     },
-    "id": "evt_tennis_013835"
+    "id": "evt_tennis_013836"
   },
   {
     "sportId": "tennis",
@@ -685938,8 +685964,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Marin Cilic vs Alexei Popyrin",
     "participants": [
-      "tennis_player_atp_BK40",
-      "tennis_player_atp_O483"
+      "tennis_player_atp_C977",
+      "tennis_player_atp_P09Z"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685953,9 +685979,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_22"
+      "tmlMatchId": "atp_2025-495_23"
     },
-    "id": "evt_tennis_013836"
+    "id": "evt_tennis_013837"
   },
   {
     "sportId": "tennis",
@@ -685964,8 +685990,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Quentin Halys vs Roberto Bautista Agut",
     "participants": [
-      "tennis_player_atp_C977",
-      "tennis_player_atp_P09Z"
+      "tennis_player_atp_HB64",
+      "tennis_player_atp_BD06"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -685979,9 +686005,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_23"
+      "tmlMatchId": "atp_2025-495_24"
     },
-    "id": "evt_tennis_013837"
+    "id": "evt_tennis_013838"
   },
   {
     "sportId": "tennis",
@@ -685990,8 +686016,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Luca Nardi vs Zizou Bergs",
     "participants": [
-      "tennis_player_atp_HB64",
-      "tennis_player_atp_BD06"
+      "tennis_player_atp_N0BG",
+      "tennis_player_atp_BU13"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686005,9 +686031,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_24"
+      "tmlMatchId": "atp_2025-495_25"
     },
-    "id": "evt_tennis_013838"
+    "id": "evt_tennis_013839"
   },
   {
     "sportId": "tennis",
@@ -686016,8 +686042,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Tallon Griekspoor vs Daniil Medvedev",
     "participants": [
-      "tennis_player_atp_N0BG",
-      "tennis_player_atp_BU13"
+      "tennis_player_atp_GJ37",
+      "tennis_player_atp_MM58"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686031,9 +686057,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_25"
+      "tmlMatchId": "atp_2025-495_26"
     },
-    "id": "evt_tennis_013839"
+    "id": "evt_tennis_013840"
   },
   {
     "sportId": "tennis",
@@ -686042,8 +686068,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Stefanos Tsitsipas vs Matteo Berrettini",
     "participants": [
-      "tennis_player_atp_GJ37",
-      "tennis_player_atp_MM58"
+      "tennis_player_atp_TE51",
+      "tennis_player_atp_BK40"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686057,9 +686083,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_26"
+      "tmlMatchId": "atp_2025-495_27"
     },
-    "id": "evt_tennis_013840"
+    "id": "evt_tennis_013841"
   },
   {
     "sportId": "tennis",
@@ -686068,8 +686094,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Felix Auger-Aliassime vs Marin Cilic",
     "participants": [
-      "tennis_player_atp_TE51",
-      "tennis_player_atp_BK40"
+      "tennis_player_atp_AG37",
+      "tennis_player_atp_C977"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686083,9 +686109,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_27"
+      "tmlMatchId": "atp_2025-495_28"
     },
-    "id": "evt_tennis_013841"
+    "id": "evt_tennis_013842"
   },
   {
     "sportId": "tennis",
@@ -686094,8 +686120,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Quentin Halys vs Luca Nardi",
     "participants": [
-      "tennis_player_atp_AG37",
-      "tennis_player_atp_C977"
+      "tennis_player_atp_HB64",
+      "tennis_player_atp_N0BG"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686109,9 +686135,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_28"
+      "tmlMatchId": "atp_2025-495_29"
     },
-    "id": "evt_tennis_013842"
+    "id": "evt_tennis_013843"
   },
   {
     "sportId": "tennis",
@@ -686120,8 +686146,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Stefanos Tsitsipas vs Tallon Griekspoor",
     "participants": [
-      "tennis_player_atp_HB64",
-      "tennis_player_atp_N0BG"
+      "tennis_player_atp_TE51",
+      "tennis_player_atp_GJ37"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686135,9 +686161,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2025-495_29"
+      "tmlMatchId": "atp_2025-495_30"
     },
-    "id": "evt_tennis_013843"
+    "id": "evt_tennis_013844"
   },
   {
     "sportId": "tennis",
@@ -686146,8 +686172,8 @@
     "date": "2025-02-24T00:00:00Z",
     "title": "Felix Auger-Aliassime vs Quentin Halys",
     "participants": [
-      "tennis_player_atp_TE51",
-      "tennis_player_atp_GJ37"
+      "tennis_player_atp_AG37",
+      "tennis_player_atp_HB64"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -686158,32 +686184,6 @@
       "loser": "tennis_player_atp_HB64",
       "score": "5-7 6-4 6-3",
       "durationMinutes": 136
-    },
-    "dataQuality": "verified",
-    "externalIds": {
-      "tmlMatchId": "atp_2025-495_30"
-    },
-    "id": "evt_tennis_013844"
-  },
-  {
-    "sportId": "tennis",
-    "competitionId": "tennis_atp_dubai",
-    "seasonId": "tennis_atp_dubai_2025",
-    "date": "2025-02-24T00:00:00Z",
-    "title": "Stefanos Tsitsipas vs Felix Auger-Aliassime",
-    "participants": [
-      "tennis_player_atp_AG37",
-      "tennis_player_atp_HB64"
-    ],
-    "sportData": {
-      "kind": "tennis_match",
-      "round": "F",
-      "surface": "Hard",
-      "tournamentLevel": "500",
-      "winner": "tennis_player_atp_TE51",
-      "loser": "tennis_player_atp_AG37",
-      "score": "6-3 6-3",
-      "durationMinutes": 88
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -701080,7 +701080,7 @@
       "tournamentLevel": "250",
       "winner": "tennis_player_atp_D923",
       "loser": "tennis_player_atp_MO44",
-      "score": "6-1 2-0 RET",
+      "score": "6-1 2-0",
       "durationMinutes": 54
     },
     "dataQuality": "verified",
@@ -726196,7 +726196,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_HB64",
       "loser": "tennis_player_atp_M0FH",
-      "score": "7-6(4) 4-1 RET",
+      "score": "7-6(4) 4-1",
       "durationMinutes": 66
     },
     "dataQuality": "verified",
@@ -772554,7 +772554,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_D0DP",
       "loser": "tennis_player_atp_K0HO",
-      "score": "7-6(5) 6-4",
+      "score": "7-5 6-4",
       "durationMinutes": 129
     },
     "dataQuality": "verified",
@@ -772788,7 +772788,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_W0BU",
       "loser": "tennis_player_atp_O09A",
-      "score": "2-6 7-6(3) 6-1",
+      "score": "2-6 7-6(3) 6-3",
       "durationMinutes": 146
     },
     "dataQuality": "verified",
@@ -772892,7 +772892,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_N771",
       "loser": "tennis_player_atp_B0P4",
-      "score": "7-6(9) 6-4",
+      "score": "7-6(7) 6-4",
       "durationMinutes": 100
     },
     "dataQuality": "verified",
@@ -772996,7 +772996,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_A0DV",
       "loser": "tennis_player_atp_D0HJ",
-      "score": "7-5 6-7(3) [10-7]",
+      "score": "5-7 7-6(3) [10-7]",
       "durationMinutes": 116
     },
     "dataQuality": "verified",
@@ -773022,7 +773022,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_S0DE",
       "loser": "tennis_player_atp_K0EP",
-      "score": "7-6(5) 6-3",
+      "score": "5-7 6-3 6-3",
       "durationMinutes": 81
     },
     "dataQuality": "verified",
@@ -773048,7 +773048,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_N897",
       "loser": "tennis_player_atp_HH06",
-      "score": "6-3 7-6(4)",
+      "score": "6-4 7-6(4)",
       "durationMinutes": 108
     },
     "dataQuality": "verified",
@@ -773178,7 +773178,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_V0GR",
       "loser": "tennis_player_atp_RH24",
-      "score": "7-6(5) 6-4",
+      "score": "7-6(5) 6-3",
       "durationMinutes": 120
     },
     "dataQuality": "verified",
@@ -773360,7 +773360,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_N0BU",
       "loser": "tennis_player_atp_V0AS",
-      "score": "7-6(2) 4-6 [10-4]",
+      "score": "7-6(4) 4-6 [10-4]",
       "durationMinutes": 103
     },
     "dataQuality": "verified",
@@ -773386,7 +773386,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_D923",
       "loser": "tennis_player_atp_AG08",
-      "score": "7-6(13) 6-1",
+      "score": "7-6(3) 6-1",
       "durationMinutes": 133
     },
     "dataQuality": "verified",
@@ -773724,8 +773724,8 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_R09X",
       "loser": "tennis_player_atp_F724",
-      "score": "6-2 6-1",
-      "durationMinutes": 66
+      "score": "6-1 6-2",
+      "durationMinutes": 63
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -773828,7 +773828,7 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_SL28",
       "loser": "tennis_player_atp_N732",
-      "score": "6-4 6-7(4) 6-4",
+      "score": "6-4 6-7(4) 6-3",
       "durationMinutes": 147
     },
     "dataQuality": "verified",
@@ -774088,8 +774088,8 @@
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_C0JP",
       "loser": "tennis_player_atp_V832",
-      "score": "6-7(5) 6-2 6-3",
-      "durationMinutes": 129
+      "score": "7-5 2-6 6-3",
+      "durationMinutes": 131
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -818283,7 +818283,7 @@
     ],
     "sportData": {
       "kind": "tennis_match",
-      "round": "RR",
+      "round": null,
       "surface": "Clay",
       "tournamentLevel": "D",
       "winner": "tennis_player_atp_KB95",
@@ -847604,7 +847604,7 @@
     "competitionId": "tennis_atp_munich",
     "seasonId": "tennis_atp_munich_2026",
     "date": "2026-04-13T00:00:00Z",
-    "title": "Botic Van De Zandschulp vs Alexandre Muller",
+    "title": "Botic van de Zandschulp vs Alexandre Muller",
     "participants": [
       "tennis_player_atp_S0S1",
       "tennis_player_atp_N0AM"
@@ -885576,7 +885576,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_Z355",
       "loser": "tennis_player_atp_L0BV",
-      "score": "6-4 7-5 3-6 7-6(6)",
+      "score": "6-4 7-5 3-6 6-3",
       "durationMinutes": 200
     },
     "dataQuality": "verified",
@@ -891414,10 +891414,36 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-21T00:00:00Z",
-    "title": "Sebastian Baez vs Miomir Kecmanovic",
+    "title": "Daniel Altmaier vs Raphael Collignon",
     "participants": [
       "tennis_player_atp_AE14",
       "tennis_player_atp_C0JP"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "R32",
+      "surface": "Clay",
+      "tournamentLevel": "250",
+      "winner": "tennis_player_atp_AE14",
+      "loser": "tennis_player_atp_C0JP",
+      "score": "6-3 6-2",
+      "durationMinutes": 84
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-319_9"
+    },
+    "id": "evt_tennis_017449"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_kitzbuhel",
+    "seasonId": "tennis_atp_kitzbuhel_2026",
+    "date": "2026-07-21T00:00:00Z",
+    "title": "Sebastian Baez vs Miomir Kecmanovic",
+    "participants": [
+      "tennis_player_atp_B0BI",
+      "tennis_player_atp_KI95"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891431,9 +891457,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_9"
+      "tmlMatchId": "atp_2026-319_10"
     },
-    "id": "evt_tennis_017449"
+    "id": "evt_tennis_017450"
   },
   {
     "sportId": "tennis",
@@ -891442,8 +891468,8 @@
     "date": "2026-07-21T00:00:00Z",
     "title": "Kilian Feldbausch vs Adolfo Daniel Vallejo",
     "participants": [
-      "tennis_player_atp_B0BI",
-      "tennis_player_atp_KI95"
+      "tennis_player_atp_F0F4",
+      "tennis_player_atp_V0DP"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891457,9 +891483,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_10"
+      "tmlMatchId": "atp_2026-319_11"
     },
-    "id": "evt_tennis_017450"
+    "id": "evt_tennis_017451"
   },
   {
     "sportId": "tennis",
@@ -891468,8 +891494,8 @@
     "date": "2026-07-21T00:00:00Z",
     "title": "Quentin Halys vs Laslo Djere",
     "participants": [
-      "tennis_player_atp_F0F4",
-      "tennis_player_atp_V0DP"
+      "tennis_player_atp_HB64",
+      "tennis_player_atp_DB63"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891483,9 +891509,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_11"
+      "tmlMatchId": "atp_2026-319_12"
     },
-    "id": "evt_tennis_017451"
+    "id": "evt_tennis_017452"
   },
   {
     "sportId": "tennis",
@@ -891494,8 +891520,8 @@
     "date": "2026-07-21T00:00:00Z",
     "title": "Alex Molcan vs Sebastian Ofner",
     "participants": [
-      "tennis_player_atp_HB64",
-      "tennis_player_atp_DB63"
+      "tennis_player_atp_MV14",
+      "tennis_player_atp_O513"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891506,32 +891532,6 @@
       "loser": "tennis_player_atp_O513",
       "score": "6-4 6-4",
       "durationMinutes": 68
-    },
-    "dataQuality": "verified",
-    "externalIds": {
-      "tmlMatchId": "atp_2026-319_12"
-    },
-    "id": "evt_tennis_017452"
-  },
-  {
-    "sportId": "tennis",
-    "competitionId": "tennis_atp_kitzbuhel",
-    "seasonId": "tennis_atp_kitzbuhel_2026",
-    "date": "2026-07-21T00:00:00Z",
-    "title": "Quentin Halys vs Valentin Vacherot",
-    "participants": [
-      "tennis_player_atp_MV14",
-      "tennis_player_atp_O513"
-    ],
-    "sportData": {
-      "kind": "tennis_match",
-      "round": "R16",
-      "surface": "Clay",
-      "tournamentLevel": "250",
-      "winner": "tennis_player_atp_HB64",
-      "loser": "tennis_player_atp_VA25",
-      "score": "6-3 6-4",
-      "durationMinutes": 78
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -891726,10 +891726,36 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-22T00:00:00Z",
-    "title": "Sebastian Baez vs Arthur Rinderknech",
+    "title": "Quentin Halys vs Valentin Vacherot",
     "participants": [
       "tennis_player_atp_HB64",
       "tennis_player_atp_VA25"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "R16",
+      "surface": "Clay",
+      "tournamentLevel": "250",
+      "winner": "tennis_player_atp_HB64",
+      "loser": "tennis_player_atp_VA25",
+      "score": "6-3 6-4",
+      "durationMinutes": 78
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-319_14"
+    },
+    "id": "evt_tennis_017461"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_kitzbuhel",
+    "seasonId": "tennis_atp_kitzbuhel_2026",
+    "date": "2026-07-22T00:00:00Z",
+    "title": "Sebastian Baez vs Arthur Rinderknech",
+    "participants": [
+      "tennis_player_atp_B0BI",
+      "tennis_player_atp_RC91"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891743,9 +891769,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_14"
+      "tmlMatchId": "atp_2026-319_15"
     },
-    "id": "evt_tennis_017461"
+    "id": "evt_tennis_017462"
   },
   {
     "sportId": "tennis",
@@ -891754,8 +891780,8 @@
     "date": "2026-07-22T00:00:00Z",
     "title": "Tomas Martin Etcheverry vs Jurij Rodionov",
     "participants": [
-      "tennis_player_atp_B0BI",
-      "tennis_player_atp_RC91"
+      "tennis_player_atp_EA24",
+      "tennis_player_atp_R09X"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891769,9 +891795,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_15"
+      "tmlMatchId": "atp_2026-319_16"
     },
-    "id": "evt_tennis_017462"
+    "id": "evt_tennis_017463"
   },
   {
     "sportId": "tennis",
@@ -891780,8 +891806,8 @@
     "date": "2026-07-22T00:00:00Z",
     "title": "Ignacio Buse vs Kilian Feldbausch",
     "participants": [
-      "tennis_player_atp_EA24",
-      "tennis_player_atp_R09X"
+      "tennis_player_atp_B0ID",
+      "tennis_player_atp_F0F4"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891795,9 +891821,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_16"
+      "tmlMatchId": "atp_2026-319_17"
     },
-    "id": "evt_tennis_017463"
+    "id": "evt_tennis_017464"
   },
   {
     "sportId": "tennis",
@@ -891806,8 +891832,8 @@
     "date": "2026-07-22T00:00:00Z",
     "title": "Mariano Navone vs Jan-Lennard Struff",
     "participants": [
-      "tennis_player_atp_B0ID",
-      "tennis_player_atp_F0F4"
+      "tennis_player_atp_N0BS",
+      "tennis_player_atp_SL28"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891821,9 +891847,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_17"
+      "tmlMatchId": "atp_2026-319_18"
     },
-    "id": "evt_tennis_017464"
+    "id": "evt_tennis_017465"
   },
   {
     "sportId": "tennis",
@@ -891832,8 +891858,8 @@
     "date": "2026-07-22T00:00:00Z",
     "title": "Yannick Hanfmann vs Marco Trungelliti",
     "participants": [
-      "tennis_player_atp_N0BS",
-      "tennis_player_atp_SL28"
+      "tennis_player_atp_H997",
+      "tennis_player_atp_TA29"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -891844,32 +891870,6 @@
       "loser": "tennis_player_atp_TA29",
       "score": "6-4 7-6(2)",
       "durationMinutes": 102
-    },
-    "dataQuality": "verified",
-    "externalIds": {
-      "tmlMatchId": "atp_2026-319_18"
-    },
-    "id": "evt_tennis_017465"
-  },
-  {
-    "sportId": "tennis",
-    "competitionId": "tennis_atp_kitzbuhel",
-    "seasonId": "tennis_atp_kitzbuhel_2026",
-    "date": "2026-07-22T00:00:00Z",
-    "title": "Alexander Bublik vs Facundo Diaz Acosta",
-    "participants": [
-      "tennis_player_atp_H997",
-      "tennis_player_atp_TA29"
-    ],
-    "sportData": {
-      "kind": "tennis_match",
-      "round": "R16",
-      "surface": "Clay",
-      "tournamentLevel": "250",
-      "winner": "tennis_player_atp_BK92",
-      "loser": "tennis_player_atp_D0CG",
-      "score": "6-3 7-5",
-      "durationMinutes": 79
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -891908,7 +891908,7 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-22T00:00:00Z",
-    "title": "Alex Molcan vs Daniel Altmaier",
+    "title": "Alexander Bublik vs Facundo Diaz Acosta",
     "participants": [
       "tennis_player_atp_BK92",
       "tennis_player_atp_D0CG"
@@ -891918,10 +891918,10 @@
       "round": "R16",
       "surface": "Clay",
       "tournamentLevel": "250",
-      "winner": "tennis_player_atp_MV14",
-      "loser": "tennis_player_atp_AE14",
-      "score": "6-3 3-6 7-5",
-      "durationMinutes": 145
+      "winner": "tennis_player_atp_BK92",
+      "loser": "tennis_player_atp_D0CG",
+      "score": "6-3 7-5",
+      "durationMinutes": 79
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -891934,20 +891934,20 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-22T00:00:00Z",
-    "title": "Tomas Martin Etcheverry vs Ignacio Buse",
+    "title": "Alex Molcan vs Daniel Altmaier",
     "participants": [
       "tennis_player_atp_MV14",
       "tennis_player_atp_AE14"
     ],
     "sportData": {
       "kind": "tennis_match",
-      "round": "QF",
+      "round": "R16",
       "surface": "Clay",
       "tournamentLevel": "250",
-      "winner": "tennis_player_atp_EA24",
-      "loser": "tennis_player_atp_B0ID",
-      "score": "6-2 7-5",
-      "durationMinutes": 103
+      "winner": "tennis_player_atp_MV14",
+      "loser": "tennis_player_atp_AE14",
+      "score": "6-3 3-6 7-5",
+      "durationMinutes": 145
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -892038,10 +892038,36 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-23T00:00:00Z",
-    "title": "Quentin Halys vs Mariano Navone",
+    "title": "Tomas Martin Etcheverry vs Ignacio Buse",
     "participants": [
       "tennis_player_atp_EA24",
       "tennis_player_atp_B0ID"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "QF",
+      "surface": "Clay",
+      "tournamentLevel": "250",
+      "winner": "tennis_player_atp_EA24",
+      "loser": "tennis_player_atp_B0ID",
+      "score": "6-2 7-5",
+      "durationMinutes": 103
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2026-319_22"
+    },
+    "id": "evt_tennis_017473"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_kitzbuhel",
+    "seasonId": "tennis_atp_kitzbuhel_2026",
+    "date": "2026-07-23T00:00:00Z",
+    "title": "Quentin Halys vs Mariano Navone",
+    "participants": [
+      "tennis_player_atp_HB64",
+      "tennis_player_atp_N0BS"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -892055,9 +892081,9 @@
     },
     "dataQuality": "verified",
     "externalIds": {
-      "tmlMatchId": "atp_2026-319_22"
+      "tmlMatchId": "atp_2026-319_23"
     },
-    "id": "evt_tennis_017473"
+    "id": "evt_tennis_017474"
   },
   {
     "sportId": "tennis",
@@ -892066,8 +892092,8 @@
     "date": "2026-07-23T00:00:00Z",
     "title": "Yannick Hanfmann vs Sebastian Baez",
     "participants": [
-      "tennis_player_atp_HB64",
-      "tennis_player_atp_N0BS"
+      "tennis_player_atp_H997",
+      "tennis_player_atp_B0BI"
     ],
     "sportData": {
       "kind": "tennis_match",
@@ -892078,32 +892104,6 @@
       "loser": "tennis_player_atp_B0BI",
       "score": "6-3 6-1",
       "durationMinutes": 78
-    },
-    "dataQuality": "verified",
-    "externalIds": {
-      "tmlMatchId": "atp_2026-319_23"
-    },
-    "id": "evt_tennis_017474"
-  },
-  {
-    "sportId": "tennis",
-    "competitionId": "tennis_atp_kitzbuhel",
-    "seasonId": "tennis_atp_kitzbuhel_2026",
-    "date": "2026-07-23T00:00:00Z",
-    "title": "Alexander Bublik vs Alex Molcan",
-    "participants": [
-      "tennis_player_atp_H997",
-      "tennis_player_atp_B0BI"
-    ],
-    "sportData": {
-      "kind": "tennis_match",
-      "round": "QF",
-      "surface": "Clay",
-      "tournamentLevel": "250",
-      "winner": "tennis_player_atp_BK92",
-      "loser": "tennis_player_atp_MV14",
-      "score": "6-3 6-2",
-      "durationMinutes": 70
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -892168,20 +892168,20 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-23T00:00:00Z",
-    "title": "Alexander Bublik vs Tomas Martin Etcheverry",
+    "title": "Alexander Bublik vs Alex Molcan",
     "participants": [
       "tennis_player_atp_BK92",
       "tennis_player_atp_MV14"
     ],
     "sportData": {
       "kind": "tennis_match",
-      "round": "SF",
+      "round": "QF",
       "surface": "Clay",
       "tournamentLevel": "250",
       "winner": "tennis_player_atp_BK92",
-      "loser": "tennis_player_atp_EA24",
-      "score": "6-3 6-4",
-      "durationMinutes": 84
+      "loser": "tennis_player_atp_MV14",
+      "score": "6-3 6-2",
+      "durationMinutes": 70
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -892246,7 +892246,7 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-24T00:00:00Z",
-    "title": "Quentin Halys vs Yannick Hanfmann",
+    "title": "Alexander Bublik vs Tomas Martin Etcheverry",
     "participants": [
       "tennis_player_atp_BK92",
       "tennis_player_atp_EA24"
@@ -892256,10 +892256,10 @@
       "round": "SF",
       "surface": "Clay",
       "tournamentLevel": "250",
-      "winner": "tennis_player_atp_HB64",
-      "loser": "tennis_player_atp_H997",
-      "score": "6-4 7-6(2)",
-      "durationMinutes": 101
+      "winner": "tennis_player_atp_BK92",
+      "loser": "tennis_player_atp_EA24",
+      "score": "6-3 6-4",
+      "durationMinutes": 84
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -892272,20 +892272,20 @@
     "competitionId": "tennis_atp_kitzbuhel",
     "seasonId": "tennis_atp_kitzbuhel_2026",
     "date": "2026-07-24T00:00:00Z",
-    "title": "Quentin Halys vs Alexander Bublik",
+    "title": "Quentin Halys vs Yannick Hanfmann",
     "participants": [
       "tennis_player_atp_HB64",
       "tennis_player_atp_H997"
     ],
     "sportData": {
       "kind": "tennis_match",
-      "round": "F",
+      "round": "SF",
       "surface": "Clay",
       "tournamentLevel": "250",
       "winner": "tennis_player_atp_HB64",
-      "loser": "tennis_player_atp_BK92",
-      "score": "6-4 7-6(6)",
-      "durationMinutes": 93
+      "loser": "tennis_player_atp_H997",
+      "score": "6-4 7-6(2)",
+      "durationMinutes": 101
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -904960,7 +904960,7 @@
     "competitionId": "tennis_atp_cincinnati_masters",
     "seasonId": "tennis_atp_cincinnati_masters_2026",
     "date": "2026-08-19T00:00:00Z",
-    "title": "Frances Tiafoe vs Learner Tien",
+    "title": "Christopher O'Connell vs Joao Fonseca",
     "participants": [
       "tennis_player_atp_TD51",
       "tennis_player_atp_T0HA"
@@ -904970,10 +904970,10 @@
       "round": "R32",
       "surface": "Hard",
       "tournamentLevel": "M",
-      "winner": "tennis_player_atp_TD51",
-      "loser": "tennis_player_atp_T0HA",
-      "score": "6-4 4-6 6-4",
-      "durationMinutes": 129
+      "winner": "tennis_player_atp_O483",
+      "loser": "tennis_player_atp_F0FV",
+      "score": "W/O",
+      "durationMinutes": null
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -905948,7 +905948,7 @@
     "competitionId": "tennis_wta_monterrey",
     "seasonId": "tennis_wta_monterrey_2026",
     "date": "2026-08-24T00:00:00Z",
-    "title": "Yuliia Starodubtseva vs Janice Tjen",
+    "title": "Diane Parry vs Oleksandra Oliynykova",
     "participants": [
       "tennis_player_wta_263857",
       "tennis_player_wta_222145"
@@ -905958,10 +905958,10 @@
       "round": "R16",
       "surface": "Hard",
       "tournamentLevel": "500",
-      "winner": "tennis_player_wta_263857",
-      "loser": "tennis_player_wta_222145",
-      "score": "6-4 6-3",
-      "durationMinutes": 111
+      "winner": "tennis_player_wta_220348",
+      "loser": "tennis_player_wta_220716",
+      "score": "6-4 7-6(3)",
+      "durationMinutes": 116
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -906078,7 +906078,7 @@
     "competitionId": "tennis_wta_monterrey",
     "seasonId": "tennis_wta_monterrey_2026",
     "date": "2026-08-24T00:00:00Z",
-    "title": "Elise Mertens vs Panna Udvardy",
+    "title": "Yuliia Starodubtseva vs Janice Tjen",
     "participants": [
       "tennis_player_wta_210722",
       "tennis_player_wta_215910"
@@ -906088,10 +906088,10 @@
       "round": "R16",
       "surface": "Hard",
       "tournamentLevel": "500",
-      "winner": "tennis_player_wta_210722",
-      "loser": "tennis_player_wta_215910",
-      "score": "6-1 4-6 6-3",
-      "durationMinutes": 114
+      "winner": "tennis_player_wta_263857",
+      "loser": "tennis_player_wta_222145",
+      "score": "6-4 6-3",
+      "durationMinutes": 111
     },
     "dataQuality": "verified",
     "externalIds": {

@@ -985,6 +985,11 @@
     "name": "Anna Rogers"
   },
   {
+    "id": "tennis_player_wta_222189",
+    "sportId": "tennis",
+    "name": "Anna Sinclair Rogers"
+  },
+  {
     "id": "tennis_player_wta_216074",
     "sportId": "tennis",
     "name": "Anna Siskova"
@@ -1666,6 +1671,11 @@
   },
   {
     "id": "tennis_player_wta_266648",
+    "sportId": "tennis",
+    "name": "Caroline Werner"
+  },
+  {
+    "id": "tennis_player_wta_270585",
     "sportId": "tennis",
     "name": "Caroline Werner"
   },
@@ -4140,6 +4150,11 @@
     "name": "Jana Kovackova"
   },
   {
+    "id": "tennis_player_wta_270058",
+    "sportId": "tennis",
+    "name": "Jana Kovackova"
+  },
+  {
     "id": "tennis_player_wta_260445",
     "sportId": "tennis",
     "name": "Jana Otzipka"
@@ -5056,6 +5071,11 @@
   },
   {
     "id": "tennis_player_wta_266642",
+    "sportId": "tennis",
+    "name": "Kristina Liutova"
+  },
+  {
+    "id": "tennis_player_wta_269714",
     "sportId": "tennis",
     "name": "Kristina Liutova"
   },
@@ -6846,6 +6866,11 @@
   },
   {
     "id": "tennis_player_wta_266644",
+    "sportId": "tennis",
+    "name": "Nauhany Vitoria Leme Da Silva"
+  },
+  {
+    "id": "tennis_player_wta_266854",
     "sportId": "tennis",
     "name": "Nauhany Vitoria Leme Da Silva"
   },
@@ -8890,6 +8915,11 @@
     "name": "Thomas Yaka Kofi Setodji"
   },
   {
+    "id": "tennis_player_atp_SY42",
+    "sportId": "tennis",
+    "name": "Thomas Yaka Kofi Setodji"
+  },
+  {
     "id": "tennis_player_atp_BD20",
     "sportId": "tennis",
     "name": "Thomaz Bellucci"
@@ -9450,6 +9480,11 @@
     "name": "Xinran Sun"
   },
   {
+    "id": "tennis_player_wta_270082",
+    "sportId": "tennis",
+    "name": "Xinran Sun"
+  },
+  {
     "id": "tennis_player_wta_252587",
     "sportId": "tennis",
     "name": "Xinxin Yao"
@@ -9685,6 +9720,11 @@
     "name": "Yu Jun Lin"
   },
   {
+    "id": "tennis_player_wta_268787",
+    "sportId": "tennis",
+    "name": "Yu Jun Lin"
+  },
+  {
     "id": "tennis_player_wta_206294",
     "sportId": "tennis",
     "name": "Yue Yuan"
@@ -9771,6 +9811,11 @@
   },
   {
     "id": "tennis_player_wta_266646",
+    "sportId": "tennis",
+    "name": "Yushan Shao"
+  },
+  {
+    "id": "tennis_player_wta_269253",
     "sportId": "tennis",
     "name": "Yushan Shao"
   },
