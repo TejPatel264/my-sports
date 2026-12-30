@@ -847604,20 +847604,20 @@
     "competitionId": "tennis_atp_munich",
     "seasonId": "tennis_atp_munich_2026",
     "date": "2026-04-13T00:00:00Z",
-    "title": "Botic van de Zandschulp vs Alexandre Muller",
+    "title": "Ben Shelton vs Emilio Nava",
     "participants": [
       "tennis_player_atp_S0S1",
       "tennis_player_atp_N0AM"
     ],
     "sportData": {
       "kind": "tennis_match",
-      "round": "R128",
+      "round": "R32",
       "surface": "Clay",
-      "tournamentLevel": "M",
-      "winner": "tennis_player_atp_V812",
-      "loser": "tennis_player_atp_MP20",
-      "score": "7-5 6-3",
-      "durationMinutes": 92
+      "tournamentLevel": "500",
+      "winner": "tennis_player_atp_S0S1",
+      "loser": "tennis_player_atp_N0AM",
+      "score": "7-6(4) 3-6 6-3",
+      "durationMinutes": 126
     },
     "dataQuality": "verified",
     "externalIds": {
