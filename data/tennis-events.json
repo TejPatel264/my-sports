@@ -576254,7 +576254,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_S0S1",
       "loser": "tennis_player_atp_N552",
-      "score": "7-6(7) 6-4",
+      "score": "7-6(7) 6-4 RET",
       "durationMinutes": 109
     },
     "dataQuality": "verified",
@@ -607272,7 +607272,7 @@
       "tournamentLevel": "500",
       "winner": "tennis_player_atp_S0S1",
       "loser": "tennis_player_atp_SU55",
-      "score": "7-6(5) 6-6 RET",
+      "score": "7-6(5) 6-6 DEF",
       "durationMinutes": null
     },
     "dataQuality": "verified",
@@ -701080,7 +701080,7 @@
       "tournamentLevel": "250",
       "winner": "tennis_player_atp_D923",
       "loser": "tennis_player_atp_MO44",
-      "score": "6-1 2-0",
+      "score": "6-1 2-0 RET",
       "durationMinutes": 54
     },
     "dataQuality": "verified",
@@ -726196,7 +726196,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_HB64",
       "loser": "tennis_player_atp_M0FH",
-      "score": "7-6(4) 4-1",
+      "score": "7-6(4) 4-1 RET",
       "durationMinutes": 66
     },
     "dataQuality": "verified",
@@ -885576,7 +885576,7 @@
       "tournamentLevel": "G",
       "winner": "tennis_player_atp_Z355",
       "loser": "tennis_player_atp_L0BV",
-      "score": "6-4 7-5 3-6 6-3",
+      "score": "6-4 7-5 3-6 7-6(6)",
       "durationMinutes": 200
     },
     "dataQuality": "verified",
@@ -905948,7 +905948,7 @@
     "competitionId": "tennis_wta_monterrey",
     "seasonId": "tennis_wta_monterrey_2026",
     "date": "2026-08-24T00:00:00Z",
-    "title": "Diane Parry vs Oleksandra Oliynykova",
+    "title": "Yuliia Starodubtseva vs Janice Tjen",
     "participants": [
       "tennis_player_wta_263857",
       "tennis_player_wta_222145"
@@ -905958,10 +905958,10 @@
       "round": "R16",
       "surface": "Hard",
       "tournamentLevel": "500",
-      "winner": "tennis_player_wta_220348",
-      "loser": "tennis_player_wta_220716",
-      "score": "6-4 7-6(3)",
-      "durationMinutes": 116
+      "winner": "tennis_player_wta_263857",
+      "loser": "tennis_player_wta_222145",
+      "score": "6-4 6-3",
+      "durationMinutes": 111
     },
     "dataQuality": "verified",
     "externalIds": {
@@ -906078,7 +906078,7 @@
     "competitionId": "tennis_wta_monterrey",
     "seasonId": "tennis_wta_monterrey_2026",
     "date": "2026-08-24T00:00:00Z",
-    "title": "Yuliia Starodubtseva vs Janice Tjen",
+    "title": "Elise Mertens vs Panna Udvardy",
     "participants": [
       "tennis_player_wta_210722",
       "tennis_player_wta_215910"
@@ -906088,10 +906088,10 @@
       "round": "R16",
       "surface": "Hard",
       "tournamentLevel": "500",
-      "winner": "tennis_player_wta_263857",
-      "loser": "tennis_player_wta_222145",
-      "score": "6-4 6-3",
-      "durationMinutes": 111
+      "winner": "tennis_player_wta_210722",
+      "loser": "tennis_player_wta_215910",
+      "score": "6-1 4-6 6-3",
+      "durationMinutes": 114
     },
     "dataQuality": "verified",
     "externalIds": {
