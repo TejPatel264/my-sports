@@ -944188,5 +944188,31 @@
       "tmlMatchId": "atp_2026-7696_15"
     },
     "id": "evt_tennis_036312"
+  },
+  {
+    "sportId": "tennis",
+    "competitionId": "tennis_atp_united_cup",
+    "seasonId": "tennis_atp_united_cup_2027",
+    "date": "2027-01-01T00:00:00Z",
+    "title": "Dino Prizmic vs Alexander Shevchenko",
+    "participants": [
+      "tennis_player_atp_P0HW",
+      "tennis_player_atp_S0H2"
+    ],
+    "sportData": {
+      "kind": "tennis_match",
+      "round": "RR",
+      "surface": "Hard",
+      "tournamentLevel": "A",
+      "winner": "tennis_player_atp_P0HW",
+      "loser": "tennis_player_atp_S0H2",
+      "score": "4-6 6-3 6-4",
+      "durationMinutes": 134
+    },
+    "dataQuality": "verified",
+    "externalIds": {
+      "tmlMatchId": "atp_2027-9900_1"
+    },
+    "id": "evt_tennis_036316"
   }
 ]
