@@ -4285,7 +4285,7 @@
       "homeTeam": "team_leeds_united",
       "awayTeam": "team_everton",
       "venue": null,
-      "result": null,
+      "result": "3-1",
       "kind": "football_match"
     },
     "dataQuality": "verified",
