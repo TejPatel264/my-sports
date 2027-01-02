@@ -7925,6 +7925,11 @@
     "label": "2025"
   },
   {
+    "id": "tennis_wta_united_cup_2027",
+    "competitionId": "tennis_wta_united_cup",
+    "label": "2027"
+  },
+  {
     "id": "tennis_wta_us_open_2020",
     "competitionId": "tennis_wta_us_open",
     "label": "2020"
